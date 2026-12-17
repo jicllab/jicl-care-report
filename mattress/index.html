@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>지클랩 안심 리포트</title>
-<meta name="claude:search" content="휴대폰에서 직접 눌러 보는 청소 현장 리포트 시험판이에요. 오늘 일정 목록에서 집을 고르면 기사 화면이 열리고, 부위별 상태·전후 사진·측정값·관리 습관을 누르고 손가락 서명을 받으면 문자 문구와 고객 리포트가 만들어져요. 쓰는 대로 자동 저장되고, 스케줄 상세의 리포트 칸에서 작성 중인 리포트를 바로 이어 써요. 매트리스, 패브릭·가죽 소파, 에어컨, 의자를 다루고, 남색과 흰색의 모바일 앱처럼 보여요.">
+<meta name="claude:search" content="휴대폰에서 직접 눌러 보는 청소 현장 리포트 시험판이에요. 오늘 일정 목록에서 집을 고르면 팀장 화면이 열리고, 부위별 상태·전후 사진·측정값·관리 습관을 누르고 손가락 서명을 받으면 문자 문구와 고객 리포트가 만들어져요. 쓰는 대로 자동 저장되고, 스케줄 상세의 리포트 칸에서 작성 중인 리포트를 바로 이어 써요. 매트리스, 패브릭·가죽 소파, 에어컨, 의자를 다루고, 남색과 흰색의 모바일 앱처럼 보여요.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{color-scheme:light dark;
@@ -287,7 +287,7 @@ const IT = {
     dryT: '마를 때까지 이렇게 해 주세요', dry: ['창문을 조금 열어 두세요', '방수 패드·커버는 다 마른 뒤 씌워 주세요'],
     okSub: '좋은 원료만 쓰고, 깨끗하게 헹궈 냈어요.',
     problem: '7일 안에 냄새나 얼룩이 다시 올라오면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
-    cleanT: "세척 전 오염이 '적은 편'이었던 매트리스 집들이 기사님께 알려 주신 관리 방법이에요.",
+    cleanT: "세척 전 오염이 '적은 편'이었던 매트리스 집들이 팀장님께 알려 주신 관리 방법이에요.",
     clean: [['방수 패드를 써요', 8], ['패드·커버를 2주에 한 번 이상 빨아요', 7], ['이불 커버를 1~2주에 한 번 빨아요', 6]],
     ph: ['background-color:#E9E1D3;background-image:radial-gradient(circle at 38% 45%,#B79C78 0 18%,transparent 34%),radial-gradient(circle at 66% 62%,#C4AB89 0 12%,transparent 26%),radial-gradient(circle at 55% 30%,#CDB797 0 8%,transparent 18%)', 'background-color:#F6F3EE;background-image:radial-gradient(circle at 38% 45%,#EADFCF 0 10%,transparent 24%)'],
     ex: { years: '3~7년', last: '처음이에요', who: ['영유아'], why: '아이가 생겨서', lv: { head: 0, body: 2, legs: 2, side: 2, stain: 1 }, mite: '많음', dust: '4.8', water: '18', t10: '2.0', t30: '2.5', ready: '오늘 밤', left: ['오래된 얼룩'], quote: '아기 침구는 따로 자주 빨아 주시면 몸통 자리가 훨씬 오래 깨끗해요.', pad: '써요', padWash: '한 달', bedWash: '한 달', rotate: '안 바꿔요', extra: ['햇볕·환기'], worst: '몸통 닿는 곳' }
@@ -311,7 +311,7 @@ const IT = {
     dryT: '마를 때까지 이렇게 해 주세요', dry: ['창문을 열거나 선풍기를 틀어 주세요', '담요·쿠션은 다 마른 뒤 올려 주세요'],
     okSub: '좋은 원료만 쓰고, 깨끗하게 헹궈 냈어요.',
     problem: '7일 안에 지운 얼룩이 다시 올라오거나 냄새가 나면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
-    cleanT: "세척 전 오염이 '적은 편'이었던 패브릭 소파 집들이 기사님께 알려 주신 관리 방법이에요.",
+    cleanT: "세척 전 오염이 '적은 편'이었던 패브릭 소파 집들이 팀장님께 알려 주신 관리 방법이에요.",
     clean: [['소파 위에 패드·담요를 깔아요', 7], ['청소기로 1주에 한 번 이상 밀어요', 6], ['소파 위에서 음식을 거의 안 먹어요', 6]],
     ph: FABRIC_PH,
     ex: { years: '1~3년', last: '처음이에요', who: ['어린이', '반려동물'], why: '얼룩·냄새', lv: { seat: 2, back: 0, arm: 1, seam: 2, stain: 1 }, mite: '보통', dust: '3.2', water: '12', t10: '1.4', t30: '1.8', stainRes: '옅게 남았어요', stainKind: '커피·음료', ready: '4시간 뒤', left: ['오래된 얼룩'], quote: '고양이가 자주 앉는 왼쪽 자리는 담요를 깔아 두시면 털과 피지가 덜 배요.', food: '가끔', pet: '매일', vac: '한 달', cover: '안 빨아요·못 벗겨요', extra: ['소파 패드·담요'], worst: '앉는 자리' }
@@ -336,7 +336,7 @@ const IT = {
     dryT: '오늘은 이렇게 해 주세요', dry: ['하루 정도는 직사광선과 난방기 바로 옆을 피해 주세요', '젖은 물건은 올려 두지 마세요'],
     okSub: '가죽 전용 세정제로 닦고 보습까지 마쳤어요.',
     problem: '7일 안에 표면이 하얗게 일어나거나 닦은 곳 색이 달라 보이면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
-    cleanT: "세척 전 오염이 '적은 편'이었던 가죽 소파 집들이 기사님께 알려 주신 관리 방법이에요.",
+    cleanT: "세척 전 오염이 '적은 편'이었던 가죽 소파 집들이 팀장님께 알려 주신 관리 방법이에요.",
     clean: [['3개월마다 보습제를 발라요', 7], ['햇빛이 직접 닿지 않아요', 7], ['소파 위에서 음식을 거의 안 먹어요', 6]],
     ph: ['background-color:#6E4A33;background-image:radial-gradient(circle at 40% 50%,#4E3222 0 18%,transparent 34%),radial-gradient(circle at 70% 35%,#5A3C29 0 10%,transparent 22%)', 'background-color:#7E5638;background-image:radial-gradient(circle at 35% 30%,#9A6D49 0 14%,transparent 40%)'],
     ex: { years: '3~7년', last: '처음이에요', who: ['어른만'], why: '정기 관리', lv: { seat: 2, back: 1, arm: 2, surface: 1, stain: 0 }, pads: { seat: 4, back: 2, armL: 4, armR: 3 }, ready: '1시간 뒤', left: ['변색'], quote: '창가 쪽 팔걸이가 많이 말라 있었어요. 낮에 커튼을 쳐 두시면 오래가요.', cleaner: '안 써요', sun: '자주', food: '가끔', extra: ['물티슈로 닦기'], worst: '앉는 자리' }
@@ -352,7 +352,7 @@ const IT = {
       P('outlet', '바람 나오는 곳', '토출구·날개', ['깨끗', '먼지·점 조금', '검은 점 많음'], '고압 세척')],
     why: ['냄새·곰팡이', '덜 시원해요', '물이 떨어져요', '이사·중고', '정기 관리'],
     ready: ['바로', '30분 뒤', '내일'],
-    leftT: '세척 말고 챙길 것',
+    leftT: '세척 말고 신경 쓸 것',
     left: { '플라스틱 누런 변색': '바람 나오는 날개 플라스틱이 누렇게 변해 있어요. 햇빛과 시간에 생긴 변색이라 세척으로는 돌아오지 않아요.', '배수 호스 막힘': '배수 호스 끝이 먼지로 막혀 있어 뚫어 두었어요. 물이 떨어지던 원인일 수 있어요.', '실외기 주변 막힘': '실외기 주변이 물건으로 막혀 있어요. 주변을 비워 두시면 더 시원해져요.', '에어컨 주변 방향제': '에어컨 가까이 방향제가 있어요. 향이 에어컨으로 빨려 들어가 냄새가 섞일 수 있어서 조금 떨어뜨려 두시면 좋아요.', '냉매 가스 확인 필요': '찬 바람이 약한 편이라 냉매 가스 점검이 필요해 보여요. 세척으로는 해결되지 않아 설치·수리 점검을 권해요.', '부품 파손 주의': '오래돼서 약해진 부품이 있어요. 날개나 덮개를 세게 당기지 말아 주세요.' },
     habits: [['filterH', '필터 청소', ['2주', '한 달', '계절에 한 번', '거의 안 해요']], ['dryH', '끄기 전에 송풍으로 말리기', ['늘', '가끔', '안 해요']], ['hours', '여름 하루 사용 시간', ['4시간 이하', '4~8시간', '8시간 이상']]],
     extraBase: ['자동건조 켜 둠', '제습기 같이 씀', '안 쓸 때 커버 씌움'], extraTech: [['창문 열고 송풍', 22], ['필터 탈취제', 14], ['청소 버튼 사용', 8]],
@@ -360,7 +360,7 @@ const IT = {
     dryT: '처음 켤 때 이렇게 해 주세요', dry: ['창문을 열고 송풍으로 10분 돌려 주세요', '그다음 냉방을 켜 주세요'],
     okSub: '좋은 원료만 쓰고, 맑은 물이 나올 때까지 헹궜어요.',
     problem: '7일 안에 냄새가 나거나 물이 떨어지면 사진이나 영상을 보내 주세요. 확인하고 다시 봐 드려요.',
-    cleanT: "세척 전 곰팡이가 '적은 편'이었던 에어컨 집들이 기사님께 알려 주신 관리 방법이에요.",
+    cleanT: "세척 전 곰팡이가 '적은 편'이었던 에어컨 집들이 팀장님께 알려 주신 관리 방법이에요.",
     clean: [['끄기 전에 늘 송풍으로 말려요', 8], ['필터를 한 달에 한 번 이상 씻어요', 6], ['제습기를 같이 써요', 5]],
     ph: ['background-color:#D5D9DE;background-image:radial-gradient(circle at 30% 40%,#3A3F45 0 6%,transparent 12%),radial-gradient(circle at 60% 55%,#2F3439 0 8%,transparent 16%),radial-gradient(circle at 75% 30%,#4A5056 0 5%,transparent 10%),repeating-linear-gradient(90deg,#C3C8CE 0 3px,transparent 3px 9px)', 'background-color:#EEF1F4;background-image:repeating-linear-gradient(90deg,#DDE2E7 0 3px,transparent 3px 9px)'],
     ex: { years: '3~7년', last: '1~2년 전', who: ['영유아', '비염·알레르기'], why: '냄새·곰팡이', lv: { filter: 2, fin: 1, drain: 2, fan: 2, outlet: 1 }, flagMold: true, flagOdor: true, mold: '심함', water: '6', t10: '6.0', t30: '7.5', w0: '2.1', out0: '13', w1: '3.0', out1: '12', ready: '바로', left: ['플라스틱 누런 변색', '배수 호스 막힘'], quote: '냉방 끄실 때 자동건조를 켜 두시면 팬에 곰팡이가 훨씬 덜 생겨요.', filterH: '계절에 한 번', dryH: '안 해요', hours: '8시간 이상', extra: ['제습기 같이 씀'] }
@@ -385,7 +385,7 @@ const IT = {
     dryT: '마를 때까지 이렇게 해 주세요', dry: ['창문을 열거나 선풍기를 틀어 주세요', '방석·쿠션은 다 마른 뒤 올려 주세요'],
     okSub: '좋은 원료만 쓰고, 깨끗하게 헹궈 냈어요.',
     problem: '7일 안에 지운 얼룩이 다시 올라오거나 냄새가 나면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
-    cleanT: "세척 전 오염이 '적은 편'이었던 의자 집들이 기사님께 알려 주신 관리 방법이에요.",
+    cleanT: "세척 전 오염이 '적은 편'이었던 의자 집들이 팀장님께 알려 주신 관리 방법이에요.",
     clean: [['방석·커버를 써요', 7], ['의자에서 음식을 거의 안 먹어요', 6], ['청소기로 1주에 한 번 이상 털어요', 5]],
     ph: FABRIC_PH,
     ex: { chairs: '4', mite: '보통', years: '1~3년', last: '처음이에요', who: ['어린이'], why: '음식 흘림', lv: { seat: 2, back: 1, arm: 0, frame: 1, stain: 1 }, dust: '1.6', water: '8', t10: '1.1', stainRes: '옅게 남았어요', stainKind: '음식', ready: '4시간 뒤', left: ['오래된 얼룩'], quote: '아이 자리 의자는 방석을 깔아 두시면 음식 얼룩이 속까지 덜 스며요.', food: '자주', sit: '2~6시간', vac: '거의 안 해요', extra: ['돌돌이 테이프'], worst: '앉는 곳' }
@@ -663,7 +663,7 @@ function detailSheet() {
 <button type="button" class="ghost" data-a="fresh">${U.arm === 'fresh' ? '한 번 더 누르면 지우고 새로 써요' : '지우고 새로 쓰기'}</button></div>` : '';
   return `<div class="sheet" data-a="bgd"><div role="dialog" aria-modal="true" aria-labelledby="sdt" class="sd">
 <div class="sd-h"><div><h2 id="sdt">${esc(d.name)} <span class="pill gray">기존</span></h2><span class="sd-time">${t.getMonth() + 1}월 ${t.getDate()}일 ${esc(j.time)} ~ ${end}</span></div><button type="button" class="sd-x" data-a="closedetail" aria-label="닫기">✕</button></div>
-<section class="sd-card"><div class="sd-ct">작업</div><div class="sd-row"><span>품목</span><b>${esc(modelOf(j))}</b></div><div class="sd-row"><span>담당</span><b>${esc(d.tech)} 기사</b></div><div class="sd-row"><span>휴대폰</span><b>${esc(d.phone) || '-'}</b></div></section>
+<section class="sd-card"><div class="sd-ct">작업</div><div class="sd-row"><span>품목</span><b>${esc(modelOf(j))}</b></div><div class="sd-row"><span>담당</span><b>${esc(d.tech)} 팀장</b></div><div class="sd-row"><span>휴대폰</span><b>${esc(d.phone) || '-'}</b></div></section>
 <section class="sd-card"><div class="sd-ct">리포트</div>
 <button type="button" class="sd-write" data-a="write" data-v="${j.id}">${ICO.pen}<span>리포트 작성</span>${ICO.chev}</button>
 ${ask}
@@ -673,7 +673,7 @@ ${!draft && !done ? '<p class="sd-empty">아직 쓴 리포트가 없어요.</p>'
 </section></div></div>`;
 }
 
-/* ───────── 기사 화면 ───────── */
+/* ───────── 팀장 화면 ───────── */
 function chips(key, list, multi, cls = '') {
   const d = D();
   return `<div class="chips">${list.map((o) => {
@@ -715,7 +715,7 @@ ${j.status === 'new' ? `<section class="card" style="flex-direction:row;align-it
 <p class="step">1 · 시작 전</p>
 <section class="card"><h2>고객 정보</h2>
 <div class="fields">${fld('name', '고객 이름', '홍길동')}${fld('phone', '휴대폰', '010-0000-0000', 'tel')}</div>
-<div class="fields">${fld('tech', '기사 이름', '이○○')}${it.count ? fld('chairs', '의자 수', '4', 'num') : '<span></span>'}</div>
+<div class="fields">${fld('tech', '팀장 이름', '이○○')}${it.count ? fld('chairs', '의자 수', '4', 'num') : '<span></span>'}</div>
 ${grp('사용 기간', chips('years', YEARS))}${grp('마지막 전문 세척', chips('last', LAST))}${grp('함께 쓰는 사람', chips('who', WHO, true), '여러 개')}${grp('세척 계기', chips('why', it.why))}</section>
 ${it.wind ? `<section class="card"><h2>바람 세기 · 세척 전</h2><p class="hint">냉방 18℃ · 바람 강으로 1분 켠 뒤, 5cm 거리에서 재요.</p><div class="fields">${fld('w0', '풍속 m/s', '2.1', 'num')}${fld('out0', '나오는 바람 ℃', '13', 'num')}</div></section>` : ''}
 <section class="card"><h2>사진</h2><p class="hint">칸을 누르면 사진을 찍거나 골라요. 후 사진은 세척 후 같은 자리에서 찍어요. 넣은 사진은 바로 저장돼요.</p>
@@ -736,7 +736,7 @@ ${it.pads ? `<section class="card"><h2>닦아낸 때 · 흰 패드 색</h2><p cl
 ${PAD_ZONES.map(([z, l]) => `<div class="padrow"><span>${l}</span><div>${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="pdn" style="background:${PAD_COLOR[n - 1]};color:${n > 3 ? '#fff' : '#3b2a17'}" data-a="pad" data-k="${z}" data-v="${n}" aria-pressed="${(d.pads || {})[z] === n}">${n}</button>`).join('')}</div></div>`).join('')}</section>` : ''}
 ${it.wind ? `<section class="card"><h2>바람 세기 · 세척 후</h2><p class="hint">세척 전과 같은 방법으로 재요.</p><div class="fields">${fld('w1', '풍속 m/s', '3.0', 'num')}${fld('out1', '나오는 바람 ℃', '12', 'num')}</div></section>` : ''}
 <section class="card">${grp(it.readyQ.replace('?', ''), chips('ready', it.ready))}${grp(it.leftT, chips('left', [...Object.keys(it.left), '없음'], true), '여러 개')}
-<label class="f">기사 한마디 · 고객 화면에 그대로 나가요<textarea data-f="quote" rows="3" placeholder="이 집에 꼭 전하고 싶은 한마디">${esc(d.quote)}</textarea></label></section>
+<label class="f">팀장 한마디 · 고객 화면에 그대로 나가요<textarea data-f="quote" rows="3" placeholder="이 집에 꼭 전하고 싶은 한마디">${esc(d.quote)}</textarea></label></section>
 
 <p class="step">3 · 고객에게 보여 주면서</p>
 <section class="card show"><h2>휴대폰을 고객에게 보여 드려요</h2><p class="hint">세 줄을 짚으며 설명하고, 관리 방법을 여쭤본 뒤 마지막에 서명을 받아요.</p>
@@ -745,10 +745,10 @@ ${it.wind ? `<section class="card"><h2>바람 세기 · 세척 후</h2><p class=
 <section class="card"><h2>고객 관리 방법</h2><p class="hint">설명하면서 여쭤보고 눌러요. 30초면 돼요.</p>
 ${it.habits.map(([hk, l, o]) => grp(l, chips(hk, o))).join('')}
 ${grp('그 밖에 하는 관리', chips('extra', [...it.extraBase, ...it.extraTech], true), '여러 개')}
-<small style="font-size:13px;color:var(--sub);margin-top:-6px">점선은 기사님들이 '기타'로 적은 것 중 많이 나온 것이에요. 옆 숫자는 예시예요.</small>
+<small style="font-size:13px;color:var(--sub);margin-top:-6px">점선은 팀장님들이 '기타'로 적은 것 중 많이 나온 것이에요. 옆 숫자는 예시예요.</small>
 ${fld('extraOther', '기타 · 직접 적기', '예: 커버 따로 씌움')}</section>
 <section class="card" id="sign"><h2>고객 확인 서명</h2><p class="hint">설명이 끝나면 마지막에 받아요.</p>
-<p class="stmt">오늘 세척 결과와 부위별 상태, 앞으로의 관리 방법을 기사님과 함께 확인했어요.</p>${sigBlock}</section>
+<p class="stmt">오늘 세척 결과와 부위별 상태, 앞으로의 관리 방법을 팀장님과 함께 확인했어요.</p>${sigBlock}</section>
 <button type="button" class="txt" style="align-self:center;color:var(--sub)" data-a="wipe">${U.arm === 'wipe' ? '한 번 더 누르면 이 일정의 내용이 모두 지워져요' : '이 일정 작성 내용 지우기'}</button>
 </main>
 <div class="bar"><small>${foot}</small>
@@ -821,8 +821,8 @@ function report() {
   const leftHtml = leftL.length ? leftL.map((x) => it.left[x]).join(' ') : (d.left || []).includes('없음') ? '모두 잘 빠졌어요.' : '';
   const ready = readyText(d.ready);
   return `<main>
-<p class="exnote">${window.__NOTE || ''}</p><div class="rh"><span class="brand">지클랩 안심 리포트</span><h2>${esc(d.name)}님,<br>${it.noun} 세척이 끝났어요</h2><span>${md(today)} · ${esc(d.tech)} 기사${k === 'chair' && num(d.chairs) ? ` · 의자 ${num(d.chairs)}개` : ''}</span></div>
-<section class="hero"><span class="q">${it.readyQ}</span><span class="a">${ready || '기사님이 알려 드려요'}</span>${ready ? `<p>${readySub(k, d.ready)}</p>` : ''}
+<p class="exnote">${window.__NOTE || ''}</p><div class="rh"><span class="brand">지클랩 안심 리포트</span><h2>${esc(d.name)}님,<br>${it.noun} 세척이 끝났어요</h2><span>${md(today)} · ${esc(d.tech)} 팀장${k === 'chair' && num(d.chairs) ? ` · 의자 ${num(d.chairs)}개` : ''}</span></div>
+<section class="hero"><span class="q">${it.readyQ}</span><span class="a">${ready || '팀장님이 알려 드려요'}</span>${ready ? `<p>${readySub(k, d.ready)}</p>` : ''}
 ${ok ? `<div class="ok"><b>✓ ${ok}</b><span>${it.okSub}</span></div>` : ''}
 <div class="drysteps"><span>${it.dryT}</span>${it.dry.map((t, i) => `<div><i>${i + 1}</i>${t}</div>`).join('')}</div></section>
 <section class="rc"><h2>세척 전·후</h2><div class="tabs" role="group" aria-label="사진 고르기">${tabs.map(([, l], i) => `<button type="button" data-a="tab" data-v="${i}" aria-pressed="${i === ti}">${esc(l)}</button>`).join('')}</div>
@@ -834,12 +834,12 @@ ${tb ? `<div class="tb"><figure>${tubeSvg(tb.v)}<figcaption>침전관 100mL</fig
 ${it.pads && padList.length ? `<div class="pads">${padList.map(([l, n]) => `<div style="background:${PAD_COLOR[n - 1]};color:${n > 3 ? '#fff' : '#3b2a17'}"><b>${n}</b><span>${l}</span></div>`).join('')}</div><p style="font-size:14px;color:var(--sub)">부위마다 흰 패드 1장으로 닦았어요. 숫자가 클수록 패드가 진하게 물들었어요 (1 거의 깨끗 ~ 5 아주 진함).</p>` : ''}
 <div>${rows.map(([l, v, t]) => `<div class="kv"><span>${esc(l)}</span><span class="pill ${t}">${esc(v)}</span></div>`).join('')}</div>
 <p>${summary}</p>${more ? `<button type="button" class="more" data-a="more" aria-expanded="${U.more}">${U.more ? '접기' : '자세히 보기'}</button>${U.more ? more : ''}` : ''}</section>
-<section class="rc"><h2>어디를 어떻게 세척했나요</h2><span class="rsub">세척 전 상태는 기사님이 지클랩 기준으로 보고 골랐어요.</span>
+<section class="rc"><h2>어디를 어떻게 세척했나요</h2><span class="rsub">세척 전 상태는 팀장님이 지클랩 기준으로 보고 골랐어요.</span>
 <div class="legend"><span>세척 전 상태</span>${[0, 1, 2].map((v) => `<span><i style="background:${COLOR[v]}"></i>${(it.legend || LVC)[v]}</span>`).join('')}</div>${scope}
-${sigOk ? `<div class="signed"><img src="${sig}" alt="고객 서명"><span>${esc(d.name)}님이 ${md(new Date(d.sigAt))} ${hm(new Date(d.sigAt))}에 이 내용을 기사님과 함께 확인하고 서명했어요.</span></div>` : ''}</section>
-${leftHtml || d.quote ? `<section class="rc"><h2>기사님이 본 것</h2>
+${sigOk ? `<div class="signed"><img src="${sig}" alt="고객 서명"><span>${esc(d.name)}님이 ${md(new Date(d.sigAt))} ${hm(new Date(d.sigAt))}에 이 내용을 팀장님과 함께 확인하고 서명했어요.</span></div>` : ''}</section>
+${leftHtml || d.quote ? `<section class="rc"><h2>팀장님이 본 것</h2>
 ${leftHtml ? `<div class="grp"><span class="lab">${it.leftT}</span><p>${leftHtml}</p></div>` : ''}
-${d.quote ? `<div class="quote"><span class="av">${esc(String(d.tech || '기').slice(0, 1))}</span><div><p>“${esc(d.quote)}”</p><small>${esc(d.tech)} 기사</small></div></div>` : ''}</section>` : ''}
+${d.quote ? `<div class="quote"><span class="av">${esc(String(d.tech || '기').slice(0, 1))}</span><div><p>“${esc(d.quote)}”</p><small>${esc(d.tech)} 팀장</small></div></div>` : ''}</section>` : ''}
 <section class="rc"><span class="badge">답이 30집 모이면 켜져요</span><h2>깨끗했던 집은 이렇게 하고 있어요</h2><span class="rsub">${it.cleanT}</span>
 <div class="bars">${it.clean.map(([l, n]) => `<div><span class="n"><span>${l}</span><b>10집 중 ${n}집</b></span><span class="t"><i style="width:${n * 10}%"></i></span></div>`).join('')}</div>
 <small style="font-size:13px;color:var(--sub)">예시 숫자예요. 이렇게 하는 집이 많았다는 뜻이고, 이것만으로 깨끗해진다는 뜻은 아니에요.</small></section>
@@ -849,7 +849,7 @@ ${adv.good ? `<p class="goodl">${adv.good}</p>` : ''}
 <div class="nx"><div><span>다음 점검</span><b>${nx[0]}</b><span>${nx[1]}</span></div><button type="button" class="sw" data-a="alarm" aria-pressed="${U.alarm}"><i></i>그때 알려 주세요</button></div>
 <small style="font-size:13px;color:var(--sub)">알림톡이나 문자로 한 번만 보내요. 언제든 끌 수 있어요.</small></section>
 <section class="rc"><h2>문제가 생기면</h2><p>${it.problem}</p><div class="links"><a href="sms:16446191">사진 보내기</a><a href="tel:16446191">전화하기</a></div><small style="font-size:13px;color:var(--sub);text-align:center">지클랩 1644-6191</small></section>
-</main>${U.show ? `<div class="showbar"><span>기사님과 함께 보는 중이에요. 설명이 끝나면 서명을 받아요.</span><button type="button" data-a="tosign">서명 받으러 가기</button></div>` : ''}`;
+</main>${U.show ? `<div class="showbar"><span>팀장님과 함께 보는 중이에요. 설명이 끝나면 서명을 받아요.</span><button type="button" data-a="tosign">서명 받으러 가기</button></div>` : ''}`;
 }
 function sheet() {
   const d = D(); const body = U.body || smsText(); const sigAt = d.sigAt ? new Date(d.sigAt) : null;
@@ -872,7 +872,7 @@ function render() {
   } else {
     const j = job(), it = IT[j.item];
     html = `<div class="views"><div class="jh"><button type="button" class="txt" data-a="home" aria-label="스케줄 상세로">← 스케줄</button><span class="jhn"><b>${esc(j.d.name)}님 · ${esc(it.label)}</b><small id="saved">${savedText(j)}</small></span></div>
-<div class="seg" role="group" aria-label="화면">${[['tech', '기사 화면'], ['cust', '고객 화면']].map(([v, l]) => `<button type="button" data-a="view" data-v="${v}" aria-pressed="${S.view === v}">${l}</button>`).join('')}</div></div>
+<div class="seg" role="group" aria-label="화면">${[['tech', '팀장 화면'], ['cust', '고객 화면']].map(([v, l]) => `<button type="button" data-a="view" data-v="${v}" aria-pressed="${S.view === v}">${l}</button>`).join('')}</div></div>
 ${S.view === 'tech' ? tech() : report()}${U.sheet ? sheet() : ''}`;
     document.title = `지클랩 안심 리포트 · ${j.d.name} ${it.label}`;
   }
