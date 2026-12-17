@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지클랩 안심 리포트</title>
+<meta name="claude:search" content="휴대폰에서 직접 눌러 보는 청소 현장 리포트 시험판이에요. 오늘 일정 목록에서 집을 고르면 기사 화면이 열리고, 부위별 상태·전후 사진·측정값·관리 습관을 누르고 손가락 서명을 받으면 문자 문구와 고객 리포트가 만들어져요. 쓰는 대로 자동 저장되고, 스케줄 상세의 리포트 칸에서 작성 중인 리포트를 바로 이어 써요. 매트리스, 패브릭·가죽 소파, 에어컨, 의자를 다루고, 남색과 흰색의 모바일 앱처럼 보여요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;
+--field:light-dark(#E4E3FB,#0c0b1b);--sur:light-dark(#F2F4F6,#101218);--card:light-dark(#FFFFFF,#1A1D25);
+--ink:light-dark(#191F28,#EEF1F5);--sub:light-dark(#5E6875,#A2ABB8);--mute:light-dark(#7D8794,#86909D);
+--line:light-dark(#E5E8EB,#2A2F3A);--bd:light-dark(#D1D6DB,#3A404C);--pri:light-dark(#4F46E5,#9590FF);--pri2:light-dark(#EEF0FF,#25234F);
+--fig:light-dark(#EEF0F3,#2A2F3A);--figl:light-dark(#B9C0C8,#56606E);--soft:light-dark(#F7F8FA,#14171E);
+--g:light-dark(#E8F6EE,#123020);--gi:light-dark(#16794A,#74DDA2);--m:light-dark(#FFF4E5,#3A2A0F);--mi:light-dark(#B45309,#F7B866);
+--w:light-dark(#FDECEC,#3D1616);--wi:light-dark(#C62828,#FF8A8A);--dark:light-dark(#191F28,#262B37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--field);color:var(--ink);font:16px/1.55 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2.5px solid var(--pri);outline-offset:2px}
+#app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--sur);display:flex;flex-direction:column}
+header{background:var(--card);padding:18px 16px 14px;display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}
+.tt{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+h1{font-size:30px;line-height:1.08;margin:0 0 6px;letter-spacing:-.02em}
+.note{margin:0;font-size:13px;color:var(--sub);line-height:1.5}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--sur);border-radius:12px;padding:4px;gap:4px}
+.seg button{min-height:42px;border:0;border-radius:9px;background:none;font-weight:700;color:var(--sub);font-size:15px}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0000002a}
+.views{position:sticky;top:0;z-index:6;background:var(--card);padding:8px 16px;border-bottom:1px solid var(--line)}
+.txt{border:0;background:none;color:var(--pri);font-weight:700;font-size:14px;padding:8px 4px;min-height:44px;flex:none}
+main{flex:1;padding:12px 12px 28px;display:flex;flex-direction:column;gap:12px}
+.step{font-size:15px;font-weight:800;color:var(--pri);padding:10px 4px 0;margin:0}
+.card{background:var(--card);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.card h2{font-size:17px;margin:0;line-height:1.3}
+.hint{font-size:13px;color:var(--sub);line-height:1.55;margin:-8px 0 0}
+.grp{display:flex;flex-direction:column;gap:7px}
+.lab{font-size:13px;font-weight:700;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.c{min-height:42px;padding:0 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);font-size:14px;font-weight:600;color:var(--sub)}
+.c[aria-pressed=true]{border:1.5px solid var(--pri);background:var(--pri2);color:var(--pri);font-weight:800}
+.c.dash{border-style:dashed}
+.c.sm{min-height:36px;font-size:13px;padding:0 10px}
+.c small{font-weight:600;opacity:.75;margin-left:5px;font-size:12px}
+.tall{min-height:58px;display:flex;flex-direction:column;justify-content:center;align-items:center;line-height:1.3;padding:4px}
+.tall b{font-size:14px}.tall span{font-size:12px;font-weight:500}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.lv{min-height:58px;padding:5px 4px;border-radius:10px;line-height:1.3;border:1px solid var(--bd);background:var(--card);color:var(--sub);font-weight:600}
+.lv b{display:block;font-size:14px}.lv span{display:block;font-size:12px;font-weight:500}
+.lv.on0{border:1.5px solid #2FB46A;background:var(--g);color:var(--gi);font-weight:800}
+.lv.on1{border:1.5px solid #F5A524;background:var(--m);color:var(--mi);font-weight:800}
+.lv.on2{border:1.5px solid #E5484D;background:var(--w);color:var(--wi);font-weight:800}
+.dot{width:22px;height:22px;border-radius:50%;color:#fff;font-size:12px;font-weight:800;display:inline-grid;place-items:center;flex:none}
+.pr{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:14px}
+.pn{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-weight:700;font-size:15px}.pn b{white-space:nowrap}.pn small{color:var(--mute);font-weight:500;font-size:13px;white-space:nowrap}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fields.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.f{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--sub);font-weight:700}
+.f input,.f textarea,select{height:48px;border:1px solid var(--bd);border-radius:10px;padding:0 12px;font-size:16px;background:var(--card);color:var(--ink);font-weight:600;width:100%}
+.f textarea{height:auto;min-height:84px;padding:10px 12px;resize:vertical;line-height:1.5;font-weight:500}
+.calc{background:var(--pri2);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.6}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) 72px 72px;gap:8px;align-items:center}
+.pl{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.pl select{height:40px;font-size:15px;padding:0 8px}
+.slot{width:72px;height:72px;border-radius:10px;border:1.5px dashed var(--bd);display:grid;place-items:center;font-size:13px;color:var(--mute);font-weight:700;background:var(--soft) center/cover no-repeat;position:relative;overflow:hidden;cursor:pointer}
+.slot input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.slot.has{border:0}
+.colh{display:grid;grid-template-columns:minmax(0,1fr) 72px 72px;gap:8px;font-size:12px;color:var(--mute);font-weight:700;text-align:center}
+.show{background:var(--dark);color:#fff}
+.show .hint{color:#B8C0CC}
+.sum{background:#fff;color:#191F28;border-radius:12px;padding:2px 14px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #F2F4F6;font-size:14px}
+.sum div:last-child{border:0}.sum span{color:#6B7684}.sum b{text-align:right}
+.btn2{min-height:48px;border:1px solid #5B6474;border-radius:12px;background:transparent;color:#fff;font-size:15px;font-weight:700}
+.stmt{margin:0;font-size:14px;line-height:1.6;background:var(--soft);border-radius:10px;padding:10px 12px}
+.sig{position:relative;border:1px solid var(--bd);border-radius:12px;background:#fff;height:170px;touch-action:none}
+.sig canvas{width:100%;height:100%;display:block;border-radius:12px;touch-action:none;cursor:crosshair}
+.sigph{position:absolute;inset:0;display:grid;place-items:center;color:#8B95A1;font-weight:700;pointer-events:none;font-size:15px;text-align:center;padding:12px}
+.sigbar{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--sub)}
+.ns{display:flex;flex-direction:column;gap:8px;background:var(--soft);border-radius:12px;padding:12px}
+.bar{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:6px;z-index:5}
+.bar small{text-align:center;font-size:13px;color:var(--sub)}
+.big{height:54px;border:0;border-radius:14px;background:var(--pri);color:#fff;font-size:17px;font-weight:800;width:100%;display:grid;place-items:center;text-decoration:none}
+.big:disabled{background:var(--line);color:var(--mute);cursor:default}
+.ghost{min-height:50px;border:1px solid var(--bd);border-radius:14px;background:var(--card);color:var(--ink);font-size:16px;font-weight:700;width:100%}
+.sheet{position:fixed;inset:0;background:#000000a0;display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.sheet>div{background:var(--card);width:100%;max-width:480px;border-radius:20px 20px 0 0;padding:20px 16px calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px;max-height:94vh;overflow:auto}
+.sheet h2{margin:0;font-size:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+/* 고객 화면 */
+.rh{padding:8px 6px 4px;display:flex;flex-direction:column;gap:6px}
+.rh .brand{font-size:13px;font-weight:800;color:var(--pri)}
+.rh h2{font-size:26px;line-height:1.25;margin:0;letter-spacing:-.02em}
+.rh span{font-size:14px;color:var(--sub)}
+.hero{background:light-dark(#4F46E5,#3B34B8);color:#fff;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.hero .q{font-size:15px;opacity:.85;font-weight:700}
+.hero .a{font-size:32px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:0;font-size:14px;opacity:.9;line-height:1.55}
+.ok{background:#fff;color:#191F28;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.ok b{font-size:15px}.ok span{font-size:13px;color:#4E5968}
+.drysteps{display:flex;flex-direction:column;gap:8px;border-top:1px solid #ffffff38;padding-top:12px}
+.drysteps>span{font-size:13px;opacity:.85;font-weight:700}
+.drysteps div{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600}
+.drysteps i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#ffffff30;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
+.rc{background:var(--card);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.rc h2{margin:0;font-size:19px;line-height:1.3}
+.rc p{margin:0;font-size:15px;line-height:1.6}
+.rsub{font-size:13px;color:var(--sub);line-height:1.5;margin-top:-8px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.tabs button{height:38px;padding:0 14px;border-radius:19px;font-size:14px;border:1px solid var(--bd);background:var(--card);color:var(--sub);font-weight:600;flex:none}
+.tabs button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--card);font-weight:800}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+.pc div{aspect-ratio:1;border-radius:12px;background-size:cover;background-position:center;position:relative}
+.pc em{position:absolute;left:8px;top:8px;font-style:normal;font-size:12px;font-weight:800;background:#000000a8;color:#fff;border-radius:6px;padding:2px 8px}
+.pc i{position:absolute;right:8px;bottom:8px;font-style:normal;font-size:11px;color:#00000080;font-weight:700}
+.tb{display:flex;gap:16px;align-items:center}
+.tb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--mute);flex:none}
+.tb .cups{font-size:24px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.kv{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.pill{font-size:13px;font-weight:800;border-radius:8px;padding:4px 10px;white-space:nowrap}
+.good{background:var(--g);color:var(--gi)}.mid{background:var(--m);color:var(--mi)}.warn{background:var(--w);color:var(--wi)}.gray{background:var(--soft);color:var(--sub)}
+.more{align-self:center;border:0;background:var(--soft);border-radius:20px;min-height:44px;padding:0 18px;font-weight:700;color:var(--sub);font-size:14px}
+.mb{display:flex;flex-direction:column;gap:6px;background:var(--soft);border-radius:14px;padding:14px}
+.mb h3{margin:0;font-size:15px}
+.mb .r{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--sub)}
+.mb .r b{color:var(--ink);font-size:16px}
+.mb small{font-size:13px;color:var(--sub);line-height:1.5}
+.scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:4px}
+.scale div{border-radius:8px;padding:6px 4px;text-align:center;font-size:12px;background:var(--card);color:var(--sub);line-height:1.35}
+.scale div.on{background:var(--ink);color:var(--card);font-weight:800}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--sub);align-items:center}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:4px}
+.sr{display:flex;flex-direction:column;gap:6px;padding:11px 0;border-top:1px solid var(--line)}
+.sr.sub{padding-left:24px}
+.srt{display:flex;align-items:center;gap:10px}
+.srn{flex:1;display:flex;flex-direction:column;gap:1px}
+.srn b{font-size:15px}.srn b small{font-size:12px;font-weight:500;color:var(--mute)}
+.srn span{font-size:13px;color:var(--sub)}.srn span.bad{color:var(--wi)}
+.sch{font-size:12px;font-weight:800;border-radius:6px;padding:4px 8px;max-width:46%;text-align:center;line-height:1.35}
+.sch.pri{color:var(--pri);background:var(--pri2)}
+.did{margin:0;font-size:13px!important;color:var(--sub);background:var(--soft);border-radius:8px;padding:7px 10px;line-height:1.5}
+.flow{font-size:13px;font-weight:700;color:var(--sub);text-align:center;background:var(--soft);border-radius:8px;padding:7px}
+.arr{text-align:center;color:var(--mute);font-size:13px;line-height:1}
+.signed{display:flex;gap:10px;align-items:center;background:var(--soft);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--sub);line-height:1.5}
+.signed img{width:84px;height:48px;object-fit:contain;background:#fff;border-radius:8px;flex:none;border:1px solid var(--line)}
+.quote{display:flex;gap:10px;align-items:flex-start}
+.av{width:36px;height:36px;border-radius:50%;background:var(--pri2);color:var(--pri);display:grid;place-items:center;font-weight:800;flex:none}
+.quote p{background:var(--soft);border-radius:4px 14px 14px 14px;padding:10px 12px}
+.quote small{display:block;font-size:12px;color:var(--mute);margin-top:4px}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bars div{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.bars .t{height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--pri);border-radius:5px}
+.bars .n{display:flex;justify-content:space-between;gap:8px}.bars .n b{flex:none;color:var(--pri)}
+.badge{align-self:flex-start;font-size:12px;font-weight:800;color:var(--mi);background:var(--m);border-radius:6px;padding:3px 8px}
+.told{font-size:13px!important;color:var(--sub);background:var(--soft);border-radius:10px;padding:8px 12px}
+.tip{display:flex;gap:12px;align-items:flex-start}
+.tip>i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;flex:none;margin-top:1px}
+.tip b{display:block;font-size:16px;line-height:1.4}.tip span{font-size:14px;color:var(--sub);line-height:1.55}
+.goodl{font-size:14px!important;color:var(--gi);background:var(--g);border-radius:10px;padding:9px 12px}
+.nx{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:14px}
+.nx b{font-size:20px;display:block}.nx span{font-size:13px;color:var(--sub)}
+.sw{display:flex;align-items:center;gap:8px;border:0;background:none;font-weight:700;font-size:14px;color:var(--ink);min-height:44px;flex:none}
+.sw i{width:44px;height:26px;border-radius:13px;background:var(--bd);position:relative;flex:none}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .15s}
+.sw[aria-pressed=true] i{background:var(--pri)}.sw[aria-pressed=true] i::after{left:21px}
+.links{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.links a{min-height:48px;border-radius:12px;border:1px solid var(--bd);display:grid;place-items:center;color:var(--ink);text-decoration:none;font-weight:700}
+.showbar{position:sticky;bottom:0;background:var(--dark);color:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px;z-index:5}
+.showbar span{flex:1;font-size:14px;line-height:1.45}
+.showbar button{min-height:46px;border:0;border-radius:12px;background:#fff;color:#191F28;font-weight:800;padding:0 16px;font-size:15px;flex:none}
+.jb{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--card);border:0;border-radius:16px;padding:16px;color:var(--ink);width:100%}
+.jt{display:flex;justify-content:space-between;align-items:center;gap:8px}.jt b{font-size:20px;letter-spacing:-.01em}
+.jn{font-size:16px;font-weight:700}.jp{font-size:13px;color:var(--sub)}
+.jr{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:10px;margin-top:4px;font-size:13px;color:var(--mute)}.jr b{color:var(--pri);font-size:15px}
+.jh{display:flex;align-items:center;gap:8px;margin-bottom:8px}.jhn{display:flex;flex-direction:column;line-height:1.3}.jhn b{font-size:16px}.jhn small{font-size:12.5px;color:var(--gi);font-weight:700}
+.padrow{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:700}.padrow div{display:flex;gap:4px}
+.pdn{width:40px;height:40px;border-radius:10px;border:2px solid transparent;font-weight:800;font-size:15px}.pdn[aria-pressed=true]{border-color:var(--pri);box-shadow:0 0 0 2px var(--card) inset}
+.pads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pads div{border-radius:10px;padding:10px 4px;text-align:center;display:flex;flex-direction:column;gap:2px}.pads b{font-size:22px;line-height:1}.pads span{font-size:12px;font-weight:700}
+.pc.one{grid-template-columns:minmax(0,1fr)}.pc.one div{aspect-ratio:4/3}
+.sd{gap:14px!important;background:var(--sur)!important}
+.sd-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;background:var(--card);margin:-20px -16px 0;padding:20px 16px 14px;border-radius:20px 20px 0 0;border-bottom:1px solid var(--line)}
+.sd-h h2{display:flex;align-items:center;gap:8px;font-size:24px}.sd-time{font-size:15px;color:var(--sub);font-weight:600}
+.sd-x{border:0;background:none;font-size:22px;color:var(--sub);min-width:44px;min-height:44px}
+.sd-card{background:var(--card);border-radius:18px;border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:10px}
+.sd-ct{font-size:14px;font-weight:700;color:var(--mute)}
+.sd-row{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:4px 0}.sd-row span{color:var(--mute)}
+.sd-write{display:flex;align-items:center;gap:12px;min-height:60px;border-radius:14px;border:1.5px solid light-dark(#C7C9F5,#3F3C86);background:var(--pri2);color:var(--pri);font-size:18px;font-weight:800;padding:0 16px;text-align:left}
+.sd-write span{flex:1}
+.sd-item{display:flex;align-items:center;gap:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:14px;text-align:left;width:100%}
+.sd-item.draft{border:1.5px solid #F5A524;background:var(--m)}
+.sd-ic{width:44px;height:44px;border-radius:12px;background:var(--pri2);color:var(--pri);display:grid;place-items:center;flex:none}
+.sd-tx{flex:1;display:flex;flex-direction:column;gap:2px}.sd-tx b{font-size:17px;display:flex;align-items:center;gap:6px}.sd-tx small{font-size:13px;color:var(--sub)}
+.sd-item>svg:last-child{color:var(--mute);flex:none}
+.sd-empty{margin:0;font-size:14px;color:var(--mute);text-align:center;padding:6px}
+.sd-ask{display:flex;flex-direction:column;gap:8px;background:var(--m);border-radius:14px;padding:14px}.sd-ask b{font-size:15px}.sd-ask span{font-size:13px;color:var(--sub)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.views{display:none!important}.exnote{margin:14px 16px 0;font-size:12.5px;line-height:1.5;color:#3B3FD8;background:#EEF0FF;border-radius:10px;padding:9px 12px;font-weight:600}</style>
+</head>
+<body>
+<div id="app"><header><div class="tt"><div><h1>안심 리포트 시험판</h1><p class="note">불러오는 중이에요.</p></div></div></header></div>
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const COLOR = ['#2FB46A', '#F5A524', '#E5484D'];
+const LVN = ['깨끗', '보통', '심함'];
+const LVC = ['깨끗', '보통', '오염 심함'];
+const GW = ['적은 편', '보통', '많은 편'];
+const TONE = ['good', 'mid', 'warn'];
+const REASONS = ['고객 요청', '분해 불가 구조', '파손 위험', '추가 작업 필요'];
+const YEARS = ['1년 미만', '1~3년', '3~7년', '7년 이상'];
+const LAST = ['처음이에요', '1년 안', '1~2년 전', '3년 넘음'];
+const WHO = ['영유아', '어린이', '반려동물', '비염·알레르기', '어른만'];
+const MITE = [['적음', '50개 미만'], ['보통', '50~100개'], ['많음', '100개 이상']];
+const MOLD = [['거의 없음', '날개 깨끗'], ['조금 있음', '점·얇은 때'], ['심함', '검은 점·덩어리']];
+const PAD_ZONES = [['seat', '앉는 자리'], ['back', '기대는 곳'], ['armL', '왼쪽 팔걸이'], ['armR', '오른쪽 팔걸이']];
+const PAD_COLOR = ['#F4EFE6', '#E6D6BC', '#CBB08A', '#A7845A', '#7A5A38'];
+const STAIN_KINDS = ['커피·음료', '음식', '볼펜·화장품', '반려동물', '모름', '기타'];
+const P = (key, name, tech, crit, deep, fix, levels) => ({ key, name, tech, crit, deep, fix, levels });
+const FABRIC_SCOPE = ['건·습식 청소', '건식 청소', '습식 청소', '손상으로 부분 케어', '손대지 않음'];
+const STAIN_SCOPE = ['중성 세제 사용', '알칼리 사용', '산성 사용', '기름 제거제 사용', '표백 처리', '손대지 않음'];
+const AC_SCOPE = ['분해 고압 세척', '고압 세척', '스팀 세척', '겉면만', '손대지 않음'];
+const FIX = {
+  '건·습식 청소': '먼지를 빨아들인 뒤 물로 씻어내고, 더러운 물을 다시 빨아들였어요.',
+  '건식 청소': '먼지와 각질을 흡입으로 빼냈어요.',
+  '습식 청소': '물로 씻어낸 뒤 더러운 물을 다시 빨아들였어요.',
+  '손상으로 부분 케어': '원단이 상한 곳이 있어, 상하지 않는 범위만 조심해서 세척했어요.',
+  '분해 고압 세척': '떼어내서 고압으로 씻었어요.',
+  '고압 세척': '떼지 않고 그 자리에서 고압으로 씻어냈어요.',
+  '스팀 세척': '스팀으로 때와 곰팡이를 불려 씻어냈어요.',
+  '겉면만': '겉면만 닦았어요.'
+};
+const STAIN_SHORT = { '중성 세제 사용': '중성 세제', '알칼리 사용': '알칼리 세제', '산성 사용': '산성 세제', '기름 제거제 사용': '기름 제거제', '표백 처리': '표백' };
+const stainName = (d) => (!d.stainKind || d.stainKind === '기타' || d.stainKind === '모름') ? '얼룩' : `${d.stainKind} 얼룩`;
+const isMulti = (it, p) => p.key === 'stain' && !!it.stainScope;
+function scopeOpts(it, p) {
+  if (isMulti(it, p)) return STAIN_SCOPE;
+  if (it.scope) return it.scope;
+  return [p.deep, '겉면만', '손대지 않음'];
+}
+function scopeOf(it, p, d) {
+  const opts = scopeOpts(it, p); const v = d.scope[p.key];
+  if (isMulti(it, p)) {
+    if (v === 'none') return ['손대지 않음'];
+    const arr = Array.isArray(v) ? v.filter((x) => opts.includes(x)) : (typeof v === 'string' && opts.includes(v) ? [v] : []);
+    return arr.length ? arr : [p.deep];
+  }
+  if (v === 'none') return '손대지 않음';
+  return typeof v === 'string' && opts.includes(v) ? v : p.deep;
+}
+const skipped = (sc) => Array.isArray(sc) ? sc.includes('손대지 않음') : sc === '손대지 않음';
+function fixText(it, p, sc) {
+  if (Array.isArray(sc)) return `쓴 것: ${sc.map((x) => STAIN_SHORT[x] || x).join('·')}. 얼룩 성분에 맞춰 골라 썼어요. 오래된 얼룩은 옅은 자국이 남을 수 있어요.`;
+  if (sc === p.deep && p.fix && !it.scope) return p.fix;
+  return FIX[sc] || p.fix;
+}
+
+const BOX = 'fill="var(--fig)" stroke="var(--figl)" stroke-width="2"';
+const SOFT = 'fill="var(--card)" stroke="var(--figl)" stroke-width="1.5"';
+const SOFA_FIG = `<rect x="40" y="20" width="220" height="48" rx="12" ${BOX}/><rect x="18" y="44" width="40" height="62" rx="12" ${BOX}/><rect x="242" y="44" width="40" height="62" rx="12" ${BOX}/><rect x="56" y="66" width="188" height="34" rx="8" ${SOFT}/><line x1="150" y1="66" x2="150" y2="100" stroke="var(--figl)" stroke-width="1.5"/><rect x="50" y="102" width="200" height="10" rx="4" ${BOX}/>`;
+const FABRIC_PH = ['background-color:#B9C1CC;background-image:radial-gradient(circle at 40% 50%,#8C7A62 0 16%,transparent 32%),radial-gradient(circle at 70% 40%,#9A8A72 0 9%,transparent 20%)', 'background-color:#CDD4DD;background-image:radial-gradient(circle at 40% 50%,#BDB6A8 0 8%,transparent 20%)'];
+const STAIN_LEFT = { '오래된 얼룩': '오래된 얼룩이 연하게 남았어요. 섬유에 물들어서 더 세게 닦으면 원단 색이 빠져요.', '변색': '누렇게 변한 곳은 오랜 시간에 생긴 변색이라 세척으로는 돌아오지 않아요.', '보풀·해짐': '보풀과 해진 곳은 원단이 닳은 거라 세척으로는 돌아오지 않아요.' };
+
+const IT = {
+  mattress: {
+    label: '매트리스', noun: '매트리스', model: '매트리스 퀸 · 습식', readyQ: '언제부터 써도 돼요?', when: '언제부터 써도 되는지',
+    tube: true, dust: true, mite: true, noCrit: true, scope: FABRIC_SCOPE, stainScope: true,
+    parts: [
+      P('head', '머리 닿는 곳', '베개 아래', ['', '', ''], '건·습식 청소'),
+      P('body', '몸통 닿는 곳', '등·엉덩이', ['', '', ''], '건·습식 청소'),
+      P('legs', '다리 닿는 곳', '발치', ['', '', ''], '건·습식 청소'),
+      P('side', '옆면·테두리', '봉제선', ['', '', ''], '건식 청소'),
+      P('stain', '얼룩', '음료·소변', ['', '', ''], '중성 세제 사용')],
+    fig: `<rect x="70" y="6" width="160" height="128" rx="10" ${BOX}/><rect x="90" y="12" width="52" height="16" rx="6" ${SOFT}/><rect x="158" y="12" width="52" height="16" rx="6" ${SOFT}/><path d="M78 48 H222 M78 96 H222" stroke="var(--figl)" stroke-width="1.5" stroke-dasharray="4 4"/>`,
+    vb: 140, pos: { head: [150, 36], body: [150, 72], legs: [150, 115], side: [70, 72], stain: [200, 88] },
+    why: ['아이가 생겨서', '이사·중고', '냄새·얼룩', '정기 관리', '기타'],
+    ready: ['바로', '2시간 뒤', '4시간 뒤', '오늘 밤', '내일 아침'],
+    leftT: '다 빠지지 않은 것',
+    left: { '오래된 얼룩': '오래된 얼룩이 연하게 남았어요. 섬유 속까지 물들어서, 더 세게 닦으면 원단이 상해요.', '변색': '누렇게 변한 곳은 오랜 시간에 생긴 변색이라 세척으로는 돌아오지 않아요.', '냄새': '냄새가 조금 남을 수 있어요. 다 마르면 대부분 사라지고, 7일 안에 다시 나면 연락 주세요.' },
+    habits: [['pad', '방수 패드·커버', ['써요', '안 써요']], ['padWash', '패드·커버 빨래', ['1주', '2주', '한 달', '거의 안 빨아요']], ['bedWash', '이불·베개 커버 빨래', ['1주', '2주', '한 달', '거의 안 빨아요']], ['rotate', '매트리스 방향 바꾸기', ['3개월마다', '1년에 한두 번', '안 바꿔요']]],
+    extraBase: ['침구 청소기', '햇볕·환기', '침구 건조기'], extraTech: [['베이킹소다 뿌리기', 34], ['스팀 다리미', 21], ['커버 2장 번갈아', 12]],
+    photos: [['whole', '전체'], ['worst', '가장 더러운 곳', ['머리 닿는 곳', '몸통 닿는 곳', '다리 닿는 곳', '옆면·테두리'], 'worst'], ['close', '가까이']],
+    dryT: '마를 때까지 이렇게 해 주세요', dry: ['창문을 조금 열어 두세요', '방수 패드·커버는 다 마른 뒤 씌워 주세요'],
+    okSub: '좋은 원료만 쓰고, 깨끗하게 헹궈 냈어요.',
+    problem: '7일 안에 냄새나 얼룩이 다시 올라오면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
+    cleanT: "세척 전 오염이 '적은 편'이었던 매트리스 집들이 기사님께 알려 주신 관리 방법이에요.",
+    clean: [['방수 패드를 써요', 8], ['패드·커버를 2주에 한 번 이상 빨아요', 7], ['이불 커버를 1~2주에 한 번 빨아요', 6]],
+    ph: ['background-color:#E9E1D3;background-image:radial-gradient(circle at 38% 45%,#B79C78 0 18%,transparent 34%),radial-gradient(circle at 66% 62%,#C4AB89 0 12%,transparent 26%),radial-gradient(circle at 55% 30%,#CDB797 0 8%,transparent 18%)', 'background-color:#F6F3EE;background-image:radial-gradient(circle at 38% 45%,#EADFCF 0 10%,transparent 24%)'],
+    ex: { years: '3~7년', last: '처음이에요', who: ['영유아'], why: '아이가 생겨서', lv: { head: 0, body: 2, legs: 2, side: 2, stain: 1 }, mite: '많음', dust: '4.8', water: '18', t10: '2.0', t30: '2.5', ready: '오늘 밤', left: ['오래된 얼룩'], quote: '아기 침구는 따로 자주 빨아 주시면 몸통 자리가 훨씬 오래 깨끗해요.', pad: '써요', padWash: '한 달', bedWash: '한 달', rotate: '안 바꿔요', extra: ['햇볕·환기'], worst: '몸통 닿는 곳' }
+  },
+  sofa: {
+    label: '패브릭 소파', noun: '소파', model: '패브릭 소파 3인 · 습식', readyQ: '언제부터 앉아도 돼요?', when: '언제부터 앉아도 되는지',
+    tube: true, dust: true, mite: true, stainRes: true, scope: FABRIC_SCOPE, stainScope: true,
+    parts: [
+      P('seat', '앉는 자리', '방석', ['때 거의 없음', '손때·변색 조금', '눈에 띄는 때·변색'], '건·습식 청소'),
+      P('back', '기대는 곳', '등받이', ['때 거의 없음', '머리 닿는 곳 때 조금', '피지·때 많음'], '건·습식 청소'),
+      P('arm', '손 닿는 곳', '팔걸이', ['때 거의 없음', '손때 조금', '손때·변색 많음'], '건·습식 청소'),
+      P('seam', '틈새', '봉제선·쿠션 사이', ['먼지 거의 없음', '먼지·부스러기 조금', '먼지·털 많음'], '건식 청소'),
+      P('stain', '얼룩', '음료·음식', ['없음', '작은 얼룩 몇 군데', '큰 얼룩·여러 군데'], '중성 세제 사용')],
+    fig: SOFA_FIG, vb: 124, pos: { back: [150, 40], seat: [100, 83], arm: [38, 72], seam: [150, 66], stain: [205, 83] },
+    why: ['얼룩·냄새', '반려동물', '이사·중고', '정기 관리', '기타'],
+    ready: ['바로', '2시간 뒤', '4시간 뒤', '6시간 뒤', '내일 아침'],
+    leftT: '다 빠지지 않은 것', left: STAIN_LEFT,
+    habits: [['food', '소파 위에서 음식 먹기', ['자주', '가끔', '거의 안 해요']], ['pet', '반려동물이 소파에 올라와요', ['매일', '가끔', '없어요']], ['vac', '청소기로 소파 밀기', ['1주', '한 달', '거의 안 해요']], ['cover', '커버 벗겨 빨기', ['한 달', '계절마다', '안 빨아요·못 벗겨요']]],
+    extraBase: ['소파 패드·담요', '패브릭 탈취제', '돌돌이 테이프'], extraTech: [['고무장갑으로 털 쓸기', 27], ['스팀 청소기', 15], ['쿠션 뒤집어 쓰기', 9]],
+    photos: [['whole', '전체'], ['worst', '가장 더러운 곳', ['앉는 자리', '기대는 곳', '손 닿는 곳', '틈새'], 'worst'], ['stainp', '얼룩', STAIN_KINDS, 'stainKind']],
+    dryT: '마를 때까지 이렇게 해 주세요', dry: ['창문을 열거나 선풍기를 틀어 주세요', '담요·쿠션은 다 마른 뒤 올려 주세요'],
+    okSub: '좋은 원료만 쓰고, 깨끗하게 헹궈 냈어요.',
+    problem: '7일 안에 지운 얼룩이 다시 올라오거나 냄새가 나면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
+    cleanT: "세척 전 오염이 '적은 편'이었던 패브릭 소파 집들이 기사님께 알려 주신 관리 방법이에요.",
+    clean: [['소파 위에 패드·담요를 깔아요', 7], ['청소기로 1주에 한 번 이상 밀어요', 6], ['소파 위에서 음식을 거의 안 먹어요', 6]],
+    ph: FABRIC_PH,
+    ex: { years: '1~3년', last: '처음이에요', who: ['어린이', '반려동물'], why: '얼룩·냄새', lv: { seat: 2, back: 0, arm: 1, seam: 2, stain: 1 }, mite: '보통', dust: '3.2', water: '12', t10: '1.4', t30: '1.8', stainRes: '옅게 남았어요', stainKind: '커피·음료', ready: '4시간 뒤', left: ['오래된 얼룩'], quote: '고양이가 자주 앉는 왼쪽 자리는 담요를 깔아 두시면 털과 피지가 덜 배요.', food: '가끔', pet: '매일', vac: '한 달', cover: '안 빨아요·못 벗겨요', extra: ['소파 패드·담요'], worst: '앉는 자리' }
+  },
+  leather: {
+    label: '가죽 소파', noun: '가죽 소파', model: '가죽 소파 3인 · 세정·보습', readyQ: '언제부터 앉아도 돼요?', when: '언제부터 앉아도 되는지',
+    pads: true, legend: ['양호', '보통', '심함'],
+    parts: [
+      P('seat', '앉는 자리', '방석', ['때 거의 없음', '손때·광택 줄어듦', '때·변색 뚜렷'], '세정·보습', '가죽 전용 세정제로 닦고 보습했어요.', ['양호', '보통', '심함']),
+      P('back', '기대는 곳', '등받이', ['때 거의 없음', '피지 자국 조금', '피지·변색 많음'], '세정·보습', '가죽 전용 세정제로 닦고 보습했어요.', ['양호', '보통', '심함']),
+      P('arm', '손 닿는 곳', '팔걸이', ['때 거의 없음', '손때 조금', '손때·변색 많음'], '세정·보습', '손때를 닦아내고 보습했어요.', ['양호', '보통', '심함']),
+      P('surface', '가죽 상태', '건조·코팅', ['촉촉하고 윤기 있음', '당기고 푸석함', '코팅이 갈라지거나 벗겨짐'], '보습', '가죽 영양제로 보습했어요.', ['건강함', '건조함', '코팅 깨짐']),
+      P('stain', '얼룩', '음료·볼펜', ['없음', '작은 얼룩 몇 군데', '큰 얼룩·여러 군데'], '얼룩 처리', '얼룩을 지웠어요. 가죽에 물든 변색은 완전히 돌아오지 않을 수 있어요.', ['양호', '보통', '심함'])],
+    fig: SOFA_FIG, vb: 124, pos: { back: [150, 40], seat: [100, 83], arm: [38, 72], surface: [240, 30], stain: [205, 83] },
+    why: ['손때·변색', '이사·중고', '갈라짐 걱정', '정기 관리', '기타'],
+    ready: ['바로', '1시간 뒤', '2시간 뒤', '4시간 뒤', '6시간 뒤'],
+    leftT: '다 빠지지 않은 것',
+    left: { '오래된 얼룩': '오래된 얼룩이 연하게 남았어요. 가죽 속까지 물들어서 더 세게 닦으면 가죽이 상해요.', '변색': '색이 바랜 곳은 햇빛과 시간에 생긴 변색이라 세척으로는 돌아오지 않아요.', '갈라짐': '갈라진 곳은 보습으로 더 번지지 않게 했지만, 원래대로 붙지는 않아요.', '코팅 손상': '코팅이 벗겨진 곳은 더 번지지 않게 보습했지만, 세척으로 코팅이 다시 생기지는 않아요.' },
+    habits: [['cleaner', '가죽 클리너·보호제', ['3개월마다', '1년에 한두 번', '안 써요']], ['sun', '햇빛이 직접 닿아요', ['자주', '가끔', '안 닿아요']], ['food', '소파 위에서 음식 먹기', ['자주', '가끔', '거의 안 해요']]],
+    extraBase: ['가습기 사용', '소파 커버·패드', '마른 천으로 닦기'], extraTech: [['물티슈로 닦기', 19], ['차양 커튼', 11], ['베이비 로션 바르기', 6]],
+    photos: [['whole', '전체'], ['worst', '가장 더러운 곳', ['앉는 자리', '기대는 곳', '손 닿는 곳'], 'worst'], ['padp', '닦아낸 패드', null, null, true]],
+    dryT: '오늘은 이렇게 해 주세요', dry: ['하루 정도는 직사광선과 난방기 바로 옆을 피해 주세요', '젖은 물건은 올려 두지 마세요'],
+    okSub: '가죽 전용 세정제로 닦고 보습까지 마쳤어요.',
+    problem: '7일 안에 표면이 하얗게 일어나거나 닦은 곳 색이 달라 보이면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
+    cleanT: "세척 전 오염이 '적은 편'이었던 가죽 소파 집들이 기사님께 알려 주신 관리 방법이에요.",
+    clean: [['3개월마다 보습제를 발라요', 7], ['햇빛이 직접 닿지 않아요', 7], ['소파 위에서 음식을 거의 안 먹어요', 6]],
+    ph: ['background-color:#6E4A33;background-image:radial-gradient(circle at 40% 50%,#4E3222 0 18%,transparent 34%),radial-gradient(circle at 70% 35%,#5A3C29 0 10%,transparent 22%)', 'background-color:#7E5638;background-image:radial-gradient(circle at 35% 30%,#9A6D49 0 14%,transparent 40%)'],
+    ex: { years: '3~7년', last: '처음이에요', who: ['어른만'], why: '정기 관리', lv: { seat: 2, back: 1, arm: 2, surface: 1, stain: 0 }, pads: { seat: 4, back: 2, armL: 4, armR: 3 }, ready: '1시간 뒤', left: ['변색'], quote: '창가 쪽 팔걸이가 많이 말라 있었어요. 낮에 커튼을 쳐 두시면 오래가요.', cleaner: '안 써요', sun: '자주', food: '가끔', extra: ['물티슈로 닦기'], worst: '앉는 자리' }
+  },
+  ac: {
+    label: '에어컨', noun: '에어컨', model: '에어컨 벽걸이 · 분해 세척', readyQ: '언제부터 켜도 돼요?', when: '언제부터 켜도 되는지',
+    tube: true, mold: true, wind: true, dil: true, scope: AC_SCOPE,
+    parts: [
+      P('filter', '먼지 거름망', '필터', ['먼지 거의 없음', '얇게 덮임', '두껍게 막힘'], '분해 고압 세척'),
+      P('fin', '찬 바람 만드는 곳', '냉각핀', ['핀 사이 깨끗', '먼지·얼룩 조금', '먼지·곰팡이로 막힘'], '고압 세척'),
+      P('drain', '물이 고이는 곳', '물받이', ['물때 없음', '물때 조금', '슬라임·곰팡이'], '고압 세척'),
+      P('fan', '바람 미는 팬', '송풍팬', ['날개 깨끗', '점·얇은 때', '검은 곰팡이 점·덩어리'], '고압 세척'),
+      P('outlet', '바람 나오는 곳', '토출구·날개', ['깨끗', '먼지·점 조금', '검은 점 많음'], '고압 세척')],
+    why: ['냄새·곰팡이', '덜 시원해요', '물이 떨어져요', '이사·중고', '정기 관리'],
+    ready: ['바로', '30분 뒤', '내일'],
+    leftT: '세척 말고 챙길 것',
+    left: { '플라스틱 누런 변색': '바람 나오는 날개 플라스틱이 누렇게 변해 있어요. 햇빛과 시간에 생긴 변색이라 세척으로는 돌아오지 않아요.', '배수 호스 막힘': '배수 호스 끝이 먼지로 막혀 있어 뚫어 두었어요. 물이 떨어지던 원인일 수 있어요.', '실외기 주변 막힘': '실외기 주변이 물건으로 막혀 있어요. 주변을 비워 두시면 더 시원해져요.', '에어컨 주변 방향제': '에어컨 가까이 방향제가 있어요. 향이 에어컨으로 빨려 들어가 냄새가 섞일 수 있어서 조금 떨어뜨려 두시면 좋아요.', '냉매 가스 확인 필요': '찬 바람이 약한 편이라 냉매 가스 점검이 필요해 보여요. 세척으로는 해결되지 않아 설치·수리 점검을 권해요.', '부품 파손 주의': '오래돼서 약해진 부품이 있어요. 날개나 덮개를 세게 당기지 말아 주세요.' },
+    habits: [['filterH', '필터 청소', ['2주', '한 달', '계절에 한 번', '거의 안 해요']], ['dryH', '끄기 전에 송풍으로 말리기', ['늘', '가끔', '안 해요']], ['hours', '여름 하루 사용 시간', ['4시간 이하', '4~8시간', '8시간 이상']]],
+    extraBase: ['자동건조 켜 둠', '제습기 같이 씀', '안 쓸 때 커버 씌움'], extraTech: [['창문 열고 송풍', 22], ['필터 탈취제', 14], ['청소 버튼 사용', 8]],
+    photos: [['fan', '바람 미는 팬'], ['fin', '찬 바람 만드는 곳'], ['drain', '물이 고이는 곳']],
+    dryT: '처음 켤 때 이렇게 해 주세요', dry: ['창문을 열고 송풍으로 10분 돌려 주세요', '그다음 냉방을 켜 주세요'],
+    okSub: '좋은 원료만 쓰고, 맑은 물이 나올 때까지 헹궜어요.',
+    problem: '7일 안에 냄새가 나거나 물이 떨어지면 사진이나 영상을 보내 주세요. 확인하고 다시 봐 드려요.',
+    cleanT: "세척 전 곰팡이가 '적은 편'이었던 에어컨 집들이 기사님께 알려 주신 관리 방법이에요.",
+    clean: [['끄기 전에 늘 송풍으로 말려요', 8], ['필터를 한 달에 한 번 이상 씻어요', 6], ['제습기를 같이 써요', 5]],
+    ph: ['background-color:#D5D9DE;background-image:radial-gradient(circle at 30% 40%,#3A3F45 0 6%,transparent 12%),radial-gradient(circle at 60% 55%,#2F3439 0 8%,transparent 16%),radial-gradient(circle at 75% 30%,#4A5056 0 5%,transparent 10%),repeating-linear-gradient(90deg,#C3C8CE 0 3px,transparent 3px 9px)', 'background-color:#EEF1F4;background-image:repeating-linear-gradient(90deg,#DDE2E7 0 3px,transparent 3px 9px)'],
+    ex: { years: '3~7년', last: '1~2년 전', who: ['영유아', '비염·알레르기'], why: '냄새·곰팡이', lv: { filter: 2, fin: 1, drain: 2, fan: 2, outlet: 1 }, flagMold: true, flagOdor: true, mold: '심함', water: '6', t10: '6.0', t30: '7.5', w0: '2.1', out0: '13', w1: '3.0', out1: '12', ready: '바로', left: ['플라스틱 누런 변색', '배수 호스 막힘'], quote: '냉방 끄실 때 자동건조를 켜 두시면 팬에 곰팡이가 훨씬 덜 생겨요.', filterH: '계절에 한 번', dryH: '안 해요', hours: '8시간 이상', extra: ['제습기 같이 씀'] }
+  },
+  chair: {
+    label: '의자', noun: '의자', model: '패브릭 의자 · 습식', readyQ: '언제부터 앉아도 돼요?', when: '언제부터 앉아도 되는지',
+    tube: true, dust: true, mite: true, stainRes: true, count: true, scope: FABRIC_SCOPE, stainScope: true,
+    parts: [
+      P('seat', '앉는 곳', '좌판', ['때 거의 없음', '손때·변색 조금', '때·변색 뚜렷'], '건·습식 청소'),
+      P('back', '기대는 곳', '등판', ['때 거의 없음', '머리·등 자국 조금', '피지·때 많음'], '건·습식 청소'),
+      P('arm', '손 닿는 곳', '팔걸이', ['때 거의 없음', '손때 조금', '손때·변색 많음'], '습식 청소'),
+      P('frame', '다리·틀', '프레임·바퀴', ['먼지 거의 없음', '먼지·머리카락 조금', '먼지·머리카락 엉킴'], '건식 청소'),
+      P('stain', '얼룩', '음료·음식', ['없음', '작은 얼룩 몇 군데', '큰 얼룩·여러 군데'], '중성 세제 사용')],
+    fig: `<rect x="108" y="8" width="84" height="62" rx="12" ${BOX}/><rect x="80" y="58" width="16" height="34" rx="6" ${BOX}/><rect x="204" y="58" width="16" height="34" rx="6" ${BOX}/><rect x="94" y="72" width="112" height="22" rx="8" ${SOFT}/><path d="M112 94 L104 140 M188 94 L196 140 M128 94 L124 140 M172 94 L176 140" stroke="var(--figl)" stroke-width="4" stroke-linecap="round"/>`,
+    vb: 146, pos: { back: [150, 36], seat: [130, 83], arm: [88, 66], frame: [106, 124], stain: [178, 83] },
+    why: ['얼룩·냄새', '음식 흘림', '이사·중고', '정기 관리', '기타'],
+    ready: ['바로', '2시간 뒤', '4시간 뒤', '내일 아침'],
+    leftT: '다 빠지지 않은 것', left: STAIN_LEFT,
+    habits: [['food', '의자에서 음식·음료 먹기', ['자주', '가끔', '거의 안 해요']], ['sit', '하루 앉는 시간', ['2시간 이하', '2~6시간', '6시간 이상']], ['vac', '청소기·솔로 털기', ['1주', '한 달', '거의 안 해요']]],
+    extraBase: ['방석·커버 사용', '패브릭 탈취제', '돌돌이 테이프'], extraTech: [['물티슈로 닦기', 12], ['의자 커버 빨래', 9], ['바퀴 머리카락 떼기', 5]],
+    photos: [['whole', '전체'], ['worst', '가장 더러운 곳', ['앉는 곳', '기대는 곳', '손 닿는 곳', '다리·틀'], 'worst'], ['stainp', '얼룩', STAIN_KINDS, 'stainKind']],
+    dryT: '마를 때까지 이렇게 해 주세요', dry: ['창문을 열거나 선풍기를 틀어 주세요', '방석·쿠션은 다 마른 뒤 올려 주세요'],
+    okSub: '좋은 원료만 쓰고, 깨끗하게 헹궈 냈어요.',
+    problem: '7일 안에 지운 얼룩이 다시 올라오거나 냄새가 나면 사진을 보내 주세요. 확인하고 다시 봐 드려요.',
+    cleanT: "세척 전 오염이 '적은 편'이었던 의자 집들이 기사님께 알려 주신 관리 방법이에요.",
+    clean: [['방석·커버를 써요', 7], ['의자에서 음식을 거의 안 먹어요', 6], ['청소기로 1주에 한 번 이상 털어요', 5]],
+    ph: FABRIC_PH,
+    ex: { chairs: '4', mite: '보통', years: '1~3년', last: '처음이에요', who: ['어린이'], why: '음식 흘림', lv: { seat: 2, back: 1, arm: 0, frame: 1, stain: 1 }, dust: '1.6', water: '8', t10: '1.1', stainRes: '옅게 남았어요', stainKind: '음식', ready: '4시간 뒤', left: ['오래된 얼룩'], quote: '아이 자리 의자는 방석을 깔아 두시면 음식 얼룩이 속까지 덜 스며요.', food: '자주', sit: '2~6시간', vac: '거의 안 해요', extra: ['돌돌이 테이프'], worst: '앉는 곳' }
+  }
+};
+
+/* ───────── 저장 ─────────
+   글자·선택은 localStorage, 사진·서명은 IndexedDB에 바로바로 저장해요. */
+const KEY = 'jicl-anshim-trial-v2';
+const OLD = 'jicl-anshim-trial-v1';
+const BL = {};
+const DB = {
+  db: null,
+  open() {
+    return new Promise((res) => {
+      try {
+        const r = indexedDB.open('jicl-anshim-trial', 1);
+        r.onupgradeneeded = () => r.result.createObjectStore('b');
+        r.onsuccess = () => { this.db = r.result; res(); };
+        r.onerror = () => res();
+        r.onblocked = () => res();
+      } catch (e) { res(); }
+    });
+  },
+  put(k, v) {
+    if (!this.db) return;
+    try { const st = this.db.transaction('b', 'readwrite').objectStore('b'); if (v == null) st.delete(k); else st.put(v, k); } catch (e) { /* 저장 못 해도 화면은 그대로 */ }
+  },
+  all() {
+    return new Promise((res) => {
+      if (!this.db) return res({});
+      try {
+        const out = {}; const rq = this.db.transaction('b').objectStore('b').openCursor();
+        rq.onsuccess = () => { const c = rq.result; if (c) { out[c.key] = c.value; c.continue(); } else res(out); };
+        rq.onerror = () => res({});
+      } catch (e) { res({}); }
+    });
+  }
+};
+
+function empty(item, name) {
+  const it = IT[item];
+  const d = { name, phone: '', tech: '이○○', years: '', last: '', who: [], why: '', lv: {}, scope: {}, reason: {}, flagMold: false, flagOdor: false, mite: '', mold: '', dust: '', water: '', t10: '', t30: '', dil: false, w0: '', out0: '', w1: '', out1: '', pads: {}, chairs: '', stainRes: '', stainKind: '', worst: '', ready: '', left: [], quote: '', extra: [], extraOther: '', sigAt: 0, noSign: false, nsr: '' };
+  it.habits.forEach(([k]) => { d[k] = ''; });
+  return d;
+}
+function withExample(item, d) {
+  const ex = JSON.parse(JSON.stringify(IT[item].ex));
+  return Object.assign(d, ex, { name: d.name, phone: d.phone, tech: d.tech });
+}
+const TODAY = () => { const t = new Date(); return `${t.getFullYear()}-${t.getMonth() + 1}-${t.getDate()}`; };
+function seed() {
+  const list = [['10:00', 'mattress', '김○○'], ['13:00', 'sofa', '박○○'], ['15:00', 'leather', '정○○'], ['17:00', 'ac', '최○○'], ['18:30', 'chair', '한○○']];
+  const jobs = list.map(([time, item, name], i) => ({ id: 'j' + (i + 1), time, item, status: 'new', savedAt: 0, doneAt: 0, d: empty(item, name) }));
+  const j = jobs[0]; withExample('mattress', j.d); j.status = 'draft'; j.savedAt = Date.now() - 40 * 60000;
+  return { v: 2, view: 'list', cur: null, day: TODAY(), seq: 6, jobs };
+}
+let S = null;
+try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { S = null; }
+if (!S || S.v !== 2 || !Array.isArray(S.jobs)) {
+  S = seed();
+  try {
+    const o = JSON.parse(localStorage.getItem(OLD));
+    if (o && o.d) {
+      Object.keys(o.d).forEach((item) => {
+        const j = S.jobs.find((x) => x.item === item); if (!j) return;
+        const od = o.d[item]; const sig = od.sig; delete od.sig;
+        j.d = Object.assign(empty(item, j.d.name), od); j.status = 'draft'; j.savedAt = Date.now();
+        if (sig) { BL[`${j.id}/sig`] = sig; }
+      });
+    }
+  } catch (e) { /* 예전 기록이 없으면 넘어가요 */ }
+}
+S.jobs.forEach((j) => { const d = j.d; if ('flag' in d) { d.flagMold = !!d.flag; delete d.flag; } if (d.flagOdor === undefined) d.flagOdor = false; if (d.mold === '많음') d.mold = '심함'; if (d.mold === '조금') d.mold = '조금 있음'; });
+const U = { tab: 0, more: false, alarm: true, show: false, sheet: false, copied: false, body: '', arm: '', detail: null, ask: false };
+/* 제안서용 예시: 실제 방문 기록으로 고정 */
+(function(){
+  const C = {"item": "sofa", "photos": [["seat", "앉는 자리"], ["whole", "전체", null, null, true]], "d": {"years": "3~7년", "last": "처음이에요", "who": [], "why": "정기 관리", "lv": {"seat": 2, "back": 1, "arm": 1, "seam": 2, "stain": 1}, "mite": "보통", "stainRes": "옅게 남았어요", "stainKind": "음식", "ready": "6시간 뒤", "left": [], "quote": "소파에 무언가 묻으면 휴지로 바로 눌러 닦아 주세요. 앉는 자리 때가 훨씬 덜 쌓여요.", "worst": "앉는 자리"}, "blobs": {"seat_b": "seat_b.jpg", "seat_a": "seat_a.jpg", "whole_a": "whole_a.jpg"}, "date": "2026-11-09T15:00:00", "note": "실제 방문(2026.11 · 패브릭 소파 · 5년 사용) 사진과 측정값으로 만든 예시예요. 고객 정보는 가렸어요.", "meas": "<div class=\"mb\"><h3>오염도 측정 · 세척 전 → 헹굼 후</h3><div class=\"r\"><span>오염도</span><b>926 → 132ppm</b></div><div class=\"r\"><span>줄어든 정도</span><b>85.7%</b></div><small>지클랩 측정기로 세척 전과 마지막 헹굼 뒤를 같은 방법으로 쟀어요.</small></div><div class=\"mb\"><h3>우리 집 공기 · 오늘 잰 값</h3><div class=\"r\"><span>온도 · 습도</span><b>20.0℃ · 63%</b></div><div class=\"r\"><span>미세먼지 (PM2.5)</span><b>28㎍/㎥ · 조금 높음</b></div><small>습도가 높은 편이라 환기를 자주 해 주시면 소파가 더 빨리 말라요.</small></div><div class=\"mb\"><h3>현미경 사진 · 소파 섬유</h3><img src=\"micro.jpg\" alt=\"현미경으로 본 소파 섬유\" style=\"display:block;width:100%;border-radius:10px;margin-top:6px\"><small>진드기 보통 · 각질 보통 · 미세먼지 심함 · 손상 경미</small></div>", "tips": null};
+  IT[C.item].photos = C.photos;
+  const d = Object.assign(empty(C.item, '김○○'), C.d, { tech: '이○○' });
+  S = { v: 2, view: 'cust', cur: 'x1', day: TODAY(), seq: 2, jobs: [{ id: 'x1', time: '', item: C.item, status: 'done', savedAt: 0, doneAt: 0, d }] };
+  Object.keys(C.blobs).forEach((k) => { BL['x1/' + k] = C.blobs[k]; });
+  window.__VISIT = C.date; window.__NOTE = C.note; window.__MEAS = C.meas; window.__TIPS = C.tips;
+  U.more = true;
+})();
+save = function () {};
+
+
+const job = () => S.jobs.find((x) => x.id === S.cur);
+const D = () => job().d;
+const blob = (slot) => BL[`${S.cur}/${slot}`];
+function setBlob(slot, v) { const k = `${S.cur}/${slot}`; if (v) BL[k] = v; else delete BL[k]; DB.put(k, v || null); touch(); }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* 저장 못 해도 화면은 그대로 */ } }
+function touch() {
+  const j = job(); if (!j) return;
+  if (j.status === 'new') j.status = 'draft';
+  j.savedAt = Date.now(); save();
+  const el = $('#saved'); if (el) el.textContent = savedText(j);
+}
+const savedText = (j) => j.savedAt ? `자동 저장됨 · ${hm(new Date(j.savedAt))}` : '쓰는 대로 자동 저장돼요';
+
+const num = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? n : null; };
+const fmt = (n) => String(Math.round(n * 10) / 10);
+const md = (d) => `${d.getMonth() + 1}월 ${d.getDate()}일`;
+const hm = (d) => { let h = d.getHours(); const m = d.getMinutes(); const ap = h < 12 ? '오전' : '오후'; h = h % 12 || 12; return `${ap} ${h}시${m ? ` ${m}분` : ''}`; };
+const lvName = (p, v) => (p.levels || LVN)[v];
+const lvCust = (p, v) => (p.levels || LVC)[v];
+const modelOf = (j) => j.item === 'chair' && num(j.d.chairs) ? `패브릭 의자 ${num(j.d.chairs)}개 · 습식` : IT[j.item].model;
+
+function readyText(v) {
+  if (!v) return '';
+  if (v === '바로') return '지금 바로';
+  if (v === '오늘 밤') return '오늘 밤 10시부터';
+  if (v === '내일 아침') return '내일 아침부터';
+  if (v === '내일') return '내일부터';
+  const m = String(v).match(/(\d+)(시간|분) 뒤/);
+  if (!m) return v;
+  const t = new Date(window.__VISIT || Date.now()); const d = new Date(t.getTime() + (m[2] === '시간' ? m[1] * 60 : +m[1]) * 60000);
+  const mm = d.getMinutes();
+  if (mm > 0 && mm <= 30) d.setMinutes(30, 0, 0); else if (mm > 30) d.setHours(d.getHours() + 1, 0, 0, 0);
+  return `${d.getDate() !== t.getDate() ? '내일 ' : ''}${hm(d)}부터`;
+}
+function cups(ml) {
+  const n = Math.round(ml / 90) / 2;
+  if (n < 0.5) return '종이컵 반 잔이 안 돼요';
+  const w = Math.floor(n); const h = n % 1 ? ' 반' : '';
+  return w ? `종이컵 약 ${w}잔${h}` : '종이컵 약 반 잔';
+}
+function tube(d) {
+  const a = num(d.t30), b = num(d.t10);
+  let v = a ?? b; if (v == null) return null;
+  const min = a != null ? 30 : 10;
+  if (d.dil) v *= 2;
+  const L = num(d.water) || 0; const perL = v * 10; const total = Math.round(perL * L / 10) * 10;
+  return { min, v, perL, L, total };
+}
+const tubeLine = (d) => { const tb = tube(d); return tb ? `${tb.min}분 값 ${fmt(tb.v)}mL${d.dil ? '(묽힌 값 ×2)' : ''} · 오늘 나온 물 전체로 치면 약 ${tb.total}mL` : '침전관 값을 넣으면 자동으로 계산돼요.'; };
+function grade(d, it) {
+  const set = it.parts.filter((p) => d.lv[p.key] != null); if (!set.length) return null;
+  const s = set.reduce((a, p) => a + d.lv[p.key], 0) + (d.flagMold ? 2 : 0) + (d.flagOdor ? 1 : 0); return s <= 2 ? 0 : s <= 6 ? 1 : 2;
+}
+const idx = (list, v) => list.findIndex((x) => x[0] === v);
+function nextCheck(k) {
+  const t = new Date(), y = t.getFullYear(), m = t.getMonth() + 1;
+  if (k === 'mattress') return [`${m < 6 ? y : y + 1}년 6월`, '장마 전'];
+  if (k === 'ac') return [`${m < 5 ? y : y + 1}년 5월`, '여름 전'];
+  if (k === 'leather') { const mm = m + 6; return [`${mm > 12 ? y + 1 : y}년 ${mm > 12 ? mm - 12 : mm}월`, '6개월 뒤 보습']; }
+  return [`${y + 1}년 ${m}월`, '1년 뒤'];
+}
+function okLine(k, who) {
+  const kid = who.some((w) => w === '영유아' || w === '어린이'), pet = who.includes('반려동물');
+  if (k === 'ac') return kid ? '아이 방에서 써도 괜찮아요' : pet ? '반려동물이 있어도 괜찮아요' : '';
+  if (k === 'mattress') return kid && pet ? '아이·반려동물도 괜찮아요' : kid ? '아이가 써도 괜찮아요' : pet ? '반려동물도 괜찮아요' : '';
+  return kid && pet ? '아이·반려동물도 괜찮아요' : kid ? '아이가 앉아도 괜찮아요' : pet ? '반려동물도 괜찮아요' : '';
+}
+function readySub(k, v) {
+  if (k === 'ac') return '속까지 헹구고 송풍으로 말려 두었어요.';
+  if (k === 'leather') return v === '바로' ? '보습까지 마쳐 바로 쓰셔도 돼요.' : '그 전에는 보습제가 가죽에 스며드는 중이에요.';
+  const base = v === '바로' ? '속까지 말려 두었어요.' : '그 전에는 속까지 마르는 중이에요.';
+  return k === 'mattress' ? base : base + ' 손으로 눌러 축축하지 않으면 앉으셔도 돼요.';
+}
+const often = (x) => ({ '1주': '1주에 한 번', '2주': '2주에 한 번', '한 달': '한 달에 한 번' }[x] || x);
+const said = (txt) => txt ? ` 지금은 ${txt}고 하셨어요.` : '';
+function advice(k, d) {
+  const t = []; const told = []; let good = '';
+  const lv = (key) => d.lv[key] ?? -1;
+  if (k === 'mattress') {
+    const mw = { '많음': '진드기 흔적이 많았어요.', '보통': '진드기 흔적이 보통이었어요.', '적음': '' }[d.mite] || '';
+    const now = !d.bedWash ? '' : d.bedWash === '거의 안 빨아요' ? '거의 안 빠신다' : `${often(d.bedWash)} 빠신다`;
+    if (d.mite === '많음' || d.mite === '보통' || (d.bedWash && !['1주', '2주'].includes(d.bedWash))) t.push(['침구를 1~2주에 한 번 뜨거운 물로 빨아 주세요', (mw + said(now)).trim() || '진드기가 좋아하는 각질과 땀이 덜 쌓여요.']);
+    if (d.pad === '안 써요') t.push(['방수 패드를 깔아 주세요', '땀과 음료가 매트리스 속까지 스미지 않아요.']);
+    if (d.rotate === '안 바꿔요') t.push(['3개월마다 머리·발 방향을 바꿔 주세요', '땀이 한 자리에만 몰리지 않아요.']);
+    if (d.pad === '써요' && d.padWash && !['1주', '2주'].includes(d.padWash)) t.push(['방수 패드도 2주에 한 번 빨아 주세요', '패드에 쌓인 땀이 다시 스며들지 않아요.']);
+    if (d.pad) told.push(`방수 패드 ${d.pad}`); if (d.padWash) told.push(`패드 빨래 ${often(d.padWash)}`); if (d.bedWash) told.push(`이불 커버 ${often(d.bedWash)}`); if (d.rotate) told.push(`방향은 ${d.rotate}`);
+    if (d.pad === '써요') good = '방수 패드는 지금처럼 계속 써 주세요.' + (lv('head') === 0 ? ' 덕분에 머리 닿는 곳은 깨끗했어요.' : '');
+  } else if (k === 'sofa' || k === 'chair') {
+    const part = k === 'sofa' ? 'seam' : 'seat';
+    const where = k === 'sofa' ? '틈새에' : '앉는 곳에';
+    const sw = ['먼지가 거의 없었어요.', '먼지가 조금 있었어요.', k === 'sofa' ? '털과 각질이 많았어요.' : '때가 많았어요.'][lv(part)];
+    const now = !d.vac ? '' : d.vac === '거의 안 해요' ? '거의 안 하신다' : `${often(d.vac)} 하신다`;
+    if (d.vac !== '1주') t.push([k === 'sofa' ? '1~2주에 한 번 앉는 자리와 틈새를 청소기로 밀어 주세요' : '1~2주에 한 번 앉는 곳을 청소기나 솔로 털어 주세요', ((sw ? `${where} ${sw}` : '') + said(now)).trim() || '먼지와 각질이 원단 속까지 덜 들어가요.']);
+    const cover = k === 'sofa' ? d.extra.includes('소파 패드·담요') : d.extra.includes('방석·커버 사용');
+    if (k === 'sofa' && d.pet && d.pet !== '없어요' && !cover) t.push(['반려동물이 앉는 자리에 담요를 깔아 주세요', '털과 피지가 원단에 덜 배요.']);
+    if (k === 'chair' && d.sit === '6시간 이상' && !cover) t.push(['오래 앉는 의자는 방석이나 커버를 써 주세요', '땀과 피지가 원단 속까지 덜 배요.']);
+    if ((d.food && d.food !== '거의 안 해요') || lv('stain') > 0) t.push(['얼룩은 문지르지 말고 마른 천으로 눌러 주세요', '문지르면 섬유 속으로 더 번져요.']);
+    if (d.food) told.push(`${k === 'sofa' ? '소파' : '의자'}에서 음식 ${d.food}`);
+    if (k === 'sofa' && d.pet) told.push(d.pet === '없어요' ? '반려동물 없어요' : `반려동물 ${d.pet} 올라와요`);
+    if (k === 'chair' && d.sit) told.push(`하루 ${d.sit} 앉아요`);
+    if (d.vac) told.push(`청소기 ${often(d.vac)}`); if (d.cover) told.push(`커버 ${d.cover}`);
+    if (cover) good = k === 'sofa' ? '소파 패드·담요는 지금처럼 계속 깔아 주세요.' + (lv('back') === 0 ? ' 덕분에 기대는 곳은 깨끗했어요.' : '') : '방석·커버는 지금처럼 써 주세요.';
+  } else if (k === 'leather') {
+    const sw = ['가죽이 건강했어요.', '가죽이 건조했어요.', '가죽 코팅이 깨져 있었어요.'][lv('surface')] || '';
+    const now = !d.cleaner ? '' : d.cleaner === '안 써요' ? '보습제를 안 쓰신다' : `보습제를 ${d.cleaner === '3개월마다' ? '3개월마다' : '1년에 한두 번'} 쓰신다`;
+    if (d.cleaner !== '3개월마다' || lv('surface') >= 1) t.push(['3개월마다 가죽 전용 보습제를 발라 주세요', (sw + said(now)).trim() || '건조해지면 갈라지고 하얗게 일어나요.']);
+    if (d.sun === '자주' || d.sun === '가끔') t.push(['햇빛이 닿는 자리는 커튼으로 가려 주세요', '햇빛을 받으면 가죽이 마르고 색이 바래요.']);
+    if (d.extra.includes('물티슈로 닦기')) t.push(['물티슈 대신 마른 천이나 살짝 적신 천으로 닦아 주세요', '물티슈에 든 성분이 가죽을 건조하게 할 수 있어요.']);
+    if (d.food && d.food !== '거의 안 해요') t.push(['음식·음료가 묻으면 바로 마른 천으로 닦아 주세요', '가죽에 스며들면 색이 변해요.']);
+    if (d.cleaner) told.push(`보습제 ${d.cleaner}`); if (d.sun) told.push(`햇빛 ${d.sun === '안 닿아요' ? '안 닿아요' : d.sun + ' 닿아요'}`); if (d.food) told.push(`소파에서 음식 ${d.food}`);
+    if (d.extra.includes('가습기 사용')) good = '가습기는 지금처럼 써 주세요. 건조할 때 가죽 갈라짐을 줄여 줘요.';
+  } else {
+    const mw = { '심함': '곰팡이가 심했어요.', '조금 있음': '곰팡이가 조금 있었어요.', '거의 없음': '' }[d.mold] || '';
+    if (d.dryH !== '늘') t.push(['냉방을 끈 뒤 송풍으로 30분 말려 주세요', `${mw}${said(!d.dryH ? '' : d.dryH === '가끔' ? '송풍을 가끔 하신다' : '송풍을 안 하신다')} 자동건조 기능이 있으면 켜 두세요.`.trim()]);
+    if (d.filterH !== '2주') t.push(['필터는 2주에 한 번 물로 씻어 그늘에서 말려 주세요', d.hours === '8시간 이상' ? '여름에 하루 8시간 넘게 쓰시면 금방 막혀요.' : lv('filter') === 2 ? '오늘 먼지 거름망이 두껍게 막혀 있었어요.' : '먼지 거름망이 막히면 바람이 약해져요.']);
+    if (d.filterH) told.push(`필터 청소 ${often(d.filterH)}`); if (d.dryH) told.push(`끄기 전 송풍 ${d.dryH}`); if (d.hours) told.push(`여름 하루 ${d.hours}`);
+    if (d.extra.includes('자동건조 켜 둠')) good = '자동건조는 지금처럼 켜 두세요.';
+    else if (d.extra.includes('제습기 같이 씀')) good = '제습기를 같이 쓰시는 건 좋아요. 방이 덜 습하면 곰팡이가 덜 자라요.';
+  }
+  if (!t.length) t.push(['지금처럼 관리해 주세요', '알려 주신 관리 방법이 깨끗했던 집들과 비슷해요.']);
+  return { tips: t.slice(0, 2), told: told.join(' · '), good };
+}
+function counts(it, d) {
+  const v = it.parts.map((p) => d.lv[p.key]); const n = (x) => v.filter((y) => y === x).length;
+  const none = v.filter((y) => y == null).length;
+  return `심함 ${n(2)} · 보통 ${n(1)} · 깨끗 ${n(0)}곳${none ? ` · 안 봄 ${none}` : ''}`;
+}
+function missing(it, d) {
+  const out = [];
+  const none = it.parts.filter((p) => d.lv[p.key] == null).length;
+  if (none) out.push(`부위별 상태 ${none}곳`);
+  if (it.tube && num(d.t10) == null && num(d.t30) == null) out.push('침전관 값');
+  if (it.pads && !Object.values(d.pads || {}).some((x) => x)) out.push('패드 색');
+  if (!d.ready) out.push(it.readyQ.replace('?', ''));
+  return out;
+}
+const photoCount = (j) => { const it = IT[j.item]; const total = it.photos.reduce((a, p) => a + (p[4] ? 1 : 2), 0); const got = Object.keys(BL).filter((k) => k.startsWith(j.id + '/') && !k.endsWith('/sig')).length; return [got, total]; };
+const canSend = (d) => (!!BL[`${S.cur}/sig`] || (d.noSign && !!d.nsr)) && !missing(IT[job().item], d).length;
+function smsText() {
+  const it = IT[job().item], d = D();
+  return `[지클랩] ${d.name}님, 오늘 ${it.noun} 세척이 끝났어요.\n${it.when}, 전·후 사진, 앞으로 관리법을 담았어요.\n▶ 리포트 보기\n(리포트 링크)\n${d.noSign && d.nsr === '고객 부재' ? '확인하시고 궁금한 점은 답장 주세요.\n' : ''}문의 1644-6191`;
+}
+const smsHref = (phone, body) => `sms:${String(phone || '').replace(/[^0-9+]/g, '')}?&body=${encodeURIComponent(body)}`;
+
+/* ───────── 일정 목록 ───────── */
+function listView() {
+  const t = new Date();
+  const order = { draft: 0, new: 1, done: 2 };
+  const jobs = [...S.jobs].sort((a, b) => (order[a.status] - order[b.status]) || a.time.localeCompare(b.time));
+  const card = (j) => {
+    const it = IT[j.item], d = j.d; const [pg, pt] = photoCount(j); const sig = !!BL[`${j.id}/sig`];
+    const set = it.parts.filter((p) => d.lv[p.key] != null).length;
+    const st = j.status === 'done' ? ['완료', 'good'] : j.status === 'draft' ? ['작성 중', 'mid'] : ['작성 전', 'gray'];
+    const prog = j.status === 'new' ? '아직 쓴 내용이 없어요' : `부위 ${set}/${it.parts.length} · 사진 ${pg}/${pt} · ${sig ? '서명 받음' : d.noSign && d.nsr ? '서명 없이' : '서명 전'}`;
+    return `<button type="button" class="jb" data-a="detail" data-v="${j.id}"><span class="jt"><b>${esc(j.time)}</b><span class="pill ${st[1]}">${st[0]}</span></span>
+<span class="jn">${esc(d.name)}님 · ${esc(modelOf(j))}</span><span class="jp">${prog}</span>
+<span class="jr">${j.status === 'draft' && j.savedAt ? `<span>${hm(new Date(j.savedAt))} 자동 저장</span>` : '<span></span>'}<b>상세 보기</b></span></button>`;
+  };
+  return `<main><p class="step">오늘 일정 · ${md(t)}</p>
+<p class="note" style="padding:0 4px">스케줄 앱처럼 일정을 누르면 상세가 열려요. 아래 리포트 칸에 '작성 중'이 보이면 눌러서 이어서 써요.</p>
+${jobs.map(card).join('')}
+<section class="card"><h2>시험 일정 더하기</h2><p class="hint">같은 품목을 한 번 더 써 보고 싶을 때 눌러요.</p>
+<div class="chips">${Object.keys(IT).map((k) => `<button type="button" class="c" data-a="add" data-v="${k}">+ ${IT[k].label}</button>`).join('')}</div></section>
+<button type="button" class="txt" style="align-self:center;color:var(--sub)" data-a="resetall">${U.arm === 'all' ? '한 번 더 누르면 모든 일정이 처음 상태로 돌아가요' : '모든 일정 처음 상태로'}</button>
+</main>`;
+}
+
+
+/* ───────── 스케줄 상세 (스케줄 앱의 상세 보기처럼) ───────── */
+const ICO = {
+  pen: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M17.5 3.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4 8.5-8.5z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>',
+  shield: '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor"/><path d="M12 16.5l-3.2-3.1a2 2 0 0 1 3.2-2.3 2 2 0 0 1 3.2 2.3L12 16.5z" fill="#fff"/></svg>',
+  chev: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+};
+function progressOf(j) {
+  const it = IT[j.item], d = j.d; const [pg, pt] = photoCount(j); const sig = !!BL[`${j.id}/sig`];
+  const set = it.parts.filter((p) => d.lv[p.key] != null).length;
+  return `부위 ${set}/${it.parts.length} · 사진 ${pg}/${pt} · ${sig ? '서명 받음' : d.noSign && d.nsr ? '서명 없이' : '서명 전'}`;
+}
+function detailSheet() {
+  const j = S.jobs.find((x) => x.id === U.detail); if (!j) return '';
+  const it = IT[j.item], d = j.d, t = new Date();
+  const [hh, mm] = j.time.split(':').map(Number); const end = `${String(hh + 2).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+  const draft = j.status === 'draft', done = j.status === 'done';
+  const ask = U.ask && draft ? `<div class="sd-ask"><b>작성 중인 안심 리포트가 있어요</b><span>${progressOf(j)} · ${hm(new Date(j.savedAt))} 자동 저장</span>
+<button type="button" class="big" data-a="open" data-v="${j.id}">이어서 쓰기</button>
+<button type="button" class="ghost" data-a="fresh">${U.arm === 'fresh' ? '한 번 더 누르면 지우고 새로 써요' : '지우고 새로 쓰기'}</button></div>` : '';
+  return `<div class="sheet" data-a="bgd"><div role="dialog" aria-modal="true" aria-labelledby="sdt" class="sd">
+<div class="sd-h"><div><h2 id="sdt">${esc(d.name)} <span class="pill gray">기존</span></h2><span class="sd-time">${t.getMonth() + 1}월 ${t.getDate()}일 ${esc(j.time)} ~ ${end}</span></div><button type="button" class="sd-x" data-a="closedetail" aria-label="닫기">✕</button></div>
+<section class="sd-card"><div class="sd-ct">작업</div><div class="sd-row"><span>품목</span><b>${esc(modelOf(j))}</b></div><div class="sd-row"><span>담당</span><b>${esc(d.tech)} 기사</b></div><div class="sd-row"><span>휴대폰</span><b>${esc(d.phone) || '-'}</b></div></section>
+<section class="sd-card"><div class="sd-ct">리포트</div>
+<button type="button" class="sd-write" data-a="write" data-v="${j.id}">${ICO.pen}<span>리포트 작성</span>${ICO.chev}</button>
+${ask}
+${draft ? `<button type="button" class="sd-item draft" data-a="open" data-v="${j.id}"><span class="sd-ic">${ICO.shield}</span><span class="sd-tx"><b>안심 리포트 <span class="pill mid">작성 중</span></b><small>${progressOf(j)}</small><small>${hm(new Date(j.savedAt))} 자동 저장 · 눌러서 이어서 쓰기</small></span>${ICO.chev}</button>` : ''}
+${done ? `<button type="button" class="sd-item" data-a="open" data-v="${j.id}"><span class="sd-ic">${ICO.shield}</span><span class="sd-tx"><b>안심 리포트</b><small>${(new Date(j.doneAt).getMonth() + 1)}/${new Date(j.doneAt).getDate()} ${String(new Date(j.doneAt).getHours()).padStart(2, '0')}:${String(new Date(j.doneAt).getMinutes()).padStart(2, '0')} · ${esc(d.tech)}</small></span>${ICO.chev}</button>` : ''}
+${!draft && !done ? '<p class="sd-empty">아직 쓴 리포트가 없어요.</p>' : ''}
+</section></div></div>`;
+}
+
+/* ───────── 기사 화면 ───────── */
+function chips(key, list, multi, cls = '') {
+  const d = D();
+  return `<div class="chips">${list.map((o) => {
+    const [l, c] = Array.isArray(o) ? o : [o];
+    const on = multi ? (d[key] || []).includes(l) : d[key] === l;
+    return `<button type="button" class="c ${c ? 'dash' : ''} ${cls}" data-a="${multi ? 'many' : 'one'}" data-k="${key}" data-v="${esc(l)}" aria-pressed="${on}">${esc(l)}${c ? `<small>${c}</small>` : ''}</button>`;
+  }).join('')}</div>`;
+}
+const grp = (label, inner, hint) => `<div class="grp"><span class="lab">${label}${hint ? ` · ${hint}` : ''}</span>${inner}</div>`;
+const fld = (k, label, ph, kind) => `<label class="f">${label}<input id="f-${S.cur}-${k}" data-f="${k}" value="${esc(D()[k] ?? '')}" placeholder="${esc(ph || '')}" ${kind === 'num' ? 'inputmode="decimal"' : kind === 'tel' ? 'type="tel" inputmode="tel"' : ''} autocomplete="off"></label>`;
+function slot(id, l) {
+  const u = blob(id);
+  return `<label class="slot ${u ? 'has' : ''}" style="${u ? `background-image:url(${u})` : ''}">${u ? '' : `+ ${l}`}<input type="file" accept="image/*" data-ph="${id}" aria-label="${l} 사진 넣기"></label>`;
+}
+function scaleBtns(key, list) {
+  const d = D();
+  return `<div class="row3">${list.map(([l, s]) => `<button type="button" class="c tall" data-a="one" data-k="${key}" data-v="${l}" aria-pressed="${d[key] === l}"><b>${l}</b><span>${s}</span></button>`).join('')}</div>`;
+}
+function tech() {
+  const j = job(), k = j.item, it = IT[k], d = j.d, nx = nextCheck(k), sig = blob('sig');
+  const parts = it.parts.map((p, i) => {
+    const v = d.lv[p.key], sc = scopeOf(it, p, d), multi = isMulti(it, p), on = (o) => multi ? sc.includes(o) : sc === o;
+    return `<div class="pr"><div class="pn"><span class="dot" style="background:${v == null ? '#CBD5E1' : COLOR[v]}">${i + 1}</span><b>${p.name}</b><small>${p.tech}</small></div>
+<div class="row3">${[0, 1, 2].map((x) => `<button type="button" class="lv ${v === x ? 'on' + x : ''}" data-a="lv" data-k="${p.key}" data-v="${x}" aria-pressed="${v === x}"><b>${lvName(p, x)}</b>${it.noCrit ? '' : `<span>${p.crit[x]}</span>`}</button>`).join('')}</div>
+<div class="chips">${scopeOpts(it, p).map((o) => `<button type="button" class="c sm" data-a="sc" data-k="${p.key}" data-v="${o}" aria-pressed="${on(o)}">${on(o) ? '✓ ' : ''}${o}</button>`).join('')}${multi ? '<small style="font-size:12px;color:var(--mute)">여러 개</small>' : ''}</div>
+${skipped(sc) ? `<div class="chips"><span class="lab">이유</span>${REASONS.map((r) => `<button type="button" class="c sm" data-a="rs" data-k="${p.key}" data-v="${r}" aria-pressed="${d.reason[p.key] === r}">${r}</button>`).join('')}</div>` : ''}</div>`;
+  }).join('');
+  const sigBlock = d.noSign
+    ? `<div class="ns"><b style="font-size:14px">서명 없이 보내는 이유</b>${chips('nsr', ['고객이 원하지 않음', '고객 부재'])}<small style="font-size:13px;color:var(--sub);line-height:1.5">${d.nsr === '고객 부재' ? "문자에 '확인하시고 궁금한 점은 답장 주세요'가 붙어요. 리포트에는 '서명 없이 보냄 · 고객 부재'로 남아요." : "리포트에는 '서명 없이 보냄'과 이유가 남아요. 고객 화면에는 서명 줄이 나오지 않아요."}</small></div>
+<button type="button" class="txt" style="align-self:center" data-a="nosign">서명 받기로 돌아가기</button>`
+    : `<div class="sig"><canvas id="sigc" aria-label="고객 서명 칸. 손가락이나 마우스로 그려요"></canvas>${sig ? '' : '<div class="sigph" id="sigph">여기에 손가락으로 서명해 주세요</div>'}</div>
+<div class="sigbar"><span>${sig ? `${esc(d.name)} · ${md(new Date(d.sigAt))} ${hm(new Date(d.sigAt))} 서명` : '서명하면 시각이 같이 남아요'}</span>${sig ? '<button type="button" class="txt" data-a="clr">다시 받기</button>' : ''}</div>
+${sig ? '' : '<button type="button" class="txt" style="align-self:center;color:var(--sub);text-decoration:underline" data-a="nosign">서명 없이 보내기</button>'}`;
+  const miss = missing(it, d); const signedOk = !!sig || (d.noSign && !!d.nsr); const can = signedOk && !miss.length;
+  const foot = miss.length ? `먼저 채워 주세요: ${miss.join(', ')}` : sig ? '관리법·다음 점검은 위 값으로 자동으로 들어가요' : signedOk ? '서명 없이 보내요 · 이유가 리포트에 남아요' : '고객 서명을 받거나, 서명 없이 보내는 이유를 골라 주세요';
+  const label = !can ? (miss.length ? '아직 보낼 수 없어요' : '서명을 먼저 받아 주세요') : sig ? '저장하고 문자로 보내기' : '서명 없이 저장하고 보내기';
+  return `<main>
+${j.status === 'new' ? `<section class="card" style="flex-direction:row;align-items:center;justify-content:space-between;gap:12px"><span style="font-size:14px;color:var(--sub)">처음부터 써 보거나, 예시 값을 채워 둘러볼 수 있어요.</span><button type="button" class="c" style="flex:none" data-a="fill">예시 값 채우기</button></section>` : ''}
+<p class="step">1 · 시작 전</p>
+<section class="card"><h2>고객 정보</h2>
+<div class="fields">${fld('name', '고객 이름', '홍길동')}${fld('phone', '휴대폰', '010-0000-0000', 'tel')}</div>
+<div class="fields">${fld('tech', '기사 이름', '이○○')}${it.count ? fld('chairs', '의자 수', '4', 'num') : '<span></span>'}</div>
+${grp('사용 기간', chips('years', YEARS))}${grp('마지막 전문 세척', chips('last', LAST))}${grp('함께 쓰는 사람', chips('who', WHO, true), '여러 개')}${grp('세척 계기', chips('why', it.why))}</section>
+${it.wind ? `<section class="card"><h2>바람 세기 · 세척 전</h2><p class="hint">냉방 18℃ · 바람 강으로 1분 켠 뒤, 5cm 거리에서 재요.</p><div class="fields">${fld('w0', '풍속 m/s', '2.1', 'num')}${fld('out0', '나오는 바람 ℃', '13', 'num')}</div></section>` : ''}
+<section class="card"><h2>사진</h2><p class="hint">칸을 누르면 사진을 찍거나 골라요. 후 사진은 세척 후 같은 자리에서 찍어요. 넣은 사진은 바로 저장돼요.</p>
+<div class="colh"><span></span><span>전</span><span>후</span></div>
+${it.photos.map(([pk, l, sel, f, single], i) => `<div class="ph"><div class="pl"><b>${'①②③'[i]} ${l}</b>${sel ? `<select data-f="${f}" aria-label="${l} 고르기"><option value="" ${d[f] ? '' : 'selected'}>고르기</option>${sel.map((o) => `<option ${d[f] === o ? 'selected' : ''}>${o}</option>`).join('')}</select>` : ''}${single ? '<span style="font-size:12px;color:var(--mute)">세척 후 한 장</span>' : ''}</div>${single ? `<span></span>${slot(pk + '_a', '사진')}` : slot(pk + '_b', '전') + slot(pk + '_a', '후')}</div>`).join('')}</section>
+<section class="card"><h2>부위별 상태와 세척 범위</h2><p class="hint">상태는 세척 전에 보고 눌러요. 세척 범위는 기본값이라 다를 때만 바꿔요.</p>${parts}
+<div class="chips">${[['flagMold', '곰팡이 있었음'], ['flagOdor', '냄새 발생했었음']].map(([f, l]) => `<button type="button" class="c ${d[f] ? '' : 'dash'}" data-a="flag" data-k="${f}" aria-pressed="${!!d[f]}">${d[f] ? '✓' : '+'} ${l}</button>`).join('')}</div></section>
+${it.mite ? `<section class="card"><h2>진드기 흔적 현미경 확인</h2><p class="hint">현미경 한 칸에서 보이는 검은 점 수예요.</p>${scaleBtns('mite', MITE)}</section>` : ''}
+${it.mold ? `<section class="card"><h2>곰팡이 · 송풍팬</h2><p class="hint">세척 전에 송풍팬 날개 사이를 보고 눌러요. 스탠드형이 아니면 팬은 떼지 않고 그 자리에서 씻어요.</p>${scaleBtns('mold', MOLD)}</section>` : ''}
+
+<p class="step">2 · 세척 후</p>
+${it.tube ? `<section class="card"><h2>얼마나 더러웠나요</h2><p class="hint">8분에 침전관을 톡톡 두드리고 10분에 읽어요. 시간이 되면 28분에 한 번 더 두드리고 30분에 읽어요. 30분은 넘기지 않아요.</p>
+<div class="fields">${it.dust ? fld('dust', '먼지 통 무게 g', '4.8', 'num') : ''}${fld('water', '폐수 L', '18', 'num')}${fld('t10', '침전관 10분 mL', '2.0', 'num')}${fld('t30', '침전관 30분 mL · 시간 되면', '', 'num')}</div>
+${it.dil ? `<button type="button" class="c ${d.dil ? '' : 'dash'}" style="align-self:flex-start" data-a="dil" aria-pressed="${!!d.dil}">${d.dil ? '✓' : '+'} 물 섞어 다시 쟀어요 (50mL + 맑은 물 50mL)</button>` : ''}
+<div class="calc" id="calc">${tubeLine(d)}</div>
+${it.stainRes ? grp('얼룩 결과', chips('stainRes', ['다 빠졌어요', '옅게 남았어요', '그대로예요'])) : ''}</section>` : ''}
+${it.pads ? `<section class="card"><h2>닦아낸 때 · 흰 패드 색</h2><p class="hint">부위마다 흰 패드 1장으로 닦고 색을 골라요. 1 거의 깨끗 ~ 5 아주 진함. 패드는 모아서 사진 ③으로 찍어요.</p>
+${PAD_ZONES.map(([z, l]) => `<div class="padrow"><span>${l}</span><div>${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="pdn" style="background:${PAD_COLOR[n - 1]};color:${n > 3 ? '#fff' : '#3b2a17'}" data-a="pad" data-k="${z}" data-v="${n}" aria-pressed="${(d.pads || {})[z] === n}">${n}</button>`).join('')}</div></div>`).join('')}</section>` : ''}
+${it.wind ? `<section class="card"><h2>바람 세기 · 세척 후</h2><p class="hint">세척 전과 같은 방법으로 재요.</p><div class="fields">${fld('w1', '풍속 m/s', '3.0', 'num')}${fld('out1', '나오는 바람 ℃', '12', 'num')}</div></section>` : ''}
+<section class="card">${grp(it.readyQ.replace('?', ''), chips('ready', it.ready))}${grp(it.leftT, chips('left', [...Object.keys(it.left), '없음'], true), '여러 개')}
+<label class="f">기사 한마디 · 고객 화면에 그대로 나가요<textarea data-f="quote" rows="3" placeholder="이 집에 꼭 전하고 싶은 한마디">${esc(d.quote)}</textarea></label></section>
+
+<p class="step">3 · 고객에게 보여 주면서</p>
+<section class="card show"><h2>휴대폰을 고객에게 보여 드려요</h2><p class="hint">세 줄을 짚으며 설명하고, 관리 방법을 여쭤본 뒤 마지막에 서명을 받아요.</p>
+<div class="sum"><div><span>${it.readyQ.replace('?', '')}</span><b>${readyText(d.ready) || '아직 안 골랐어요'}</b></div><div><span>부위별 상태</span><b>${counts(it, d)}</b></div><div><span>다음 점검</span><b>${nx[0]} (${nx[1]})</b></div></div>
+<button type="button" class="btn2" data-a="show">고객 화면 그대로 보여 주기</button></section>
+<section class="card"><h2>고객 관리 방법</h2><p class="hint">설명하면서 여쭤보고 눌러요. 30초면 돼요.</p>
+${it.habits.map(([hk, l, o]) => grp(l, chips(hk, o))).join('')}
+${grp('그 밖에 하는 관리', chips('extra', [...it.extraBase, ...it.extraTech], true), '여러 개')}
+<small style="font-size:13px;color:var(--sub);margin-top:-6px">점선은 기사님들이 '기타'로 적은 것 중 많이 나온 것이에요. 옆 숫자는 예시예요.</small>
+${fld('extraOther', '기타 · 직접 적기', '예: 커버 따로 씌움')}</section>
+<section class="card" id="sign"><h2>고객 확인 서명</h2><p class="hint">설명이 끝나면 마지막에 받아요.</p>
+<p class="stmt">오늘 세척 결과와 부위별 상태, 앞으로의 관리 방법을 기사님과 함께 확인했어요.</p>${sigBlock}</section>
+<button type="button" class="txt" style="align-self:center;color:var(--sub)" data-a="wipe">${U.arm === 'wipe' ? '한 번 더 누르면 이 일정의 내용이 모두 지워져요' : '이 일정 작성 내용 지우기'}</button>
+</main>
+<div class="bar"><small>${foot}</small>
+<button type="button" class="big" data-a="send" ${can ? '' : 'disabled'}>${label}</button></div>`;
+}
+
+/* ───────── 고객 화면 ───────── */
+function tubeSvg(v) {
+  const f = Math.min(1, Math.cbrt(Math.max(0, v) / 10));
+  const y = 94 - f * 40; const w = 36 * (94 - y) / 86;
+  return `<svg viewBox="0 0 44 104" width="44" height="104" aria-hidden="true"><rect x="14" y="0" width="16" height="7" rx="2" fill="var(--figl)"/><path d="M4 8 H40 L22 94 Z" fill="light-dark(#EAF2F8,#1E2A33)"/><path d="M${fmt(22 - w / 2)} ${fmt(y)} H${fmt(22 + w / 2)} L22 94 Z" fill="#8A6A45"/><path d="M4 8 H40 L22 94 Z" fill="none" stroke="var(--figl)" stroke-width="1.5"/></svg>`;
+}
+function srow(i, p, d, sub) {
+  const it = IT[job().item], v = d.lv[p.key], sc = scopeOf(it, p, d);
+  const ch = p.key === 'stain' && v === 0 ? ['얼룩 없음', 'gray'] : skipped(sc) ? ['손대지 않음' + (d.reason[p.key] ? ' · ' + d.reason[p.key] : ''), 'gray'] : Array.isArray(sc) ? ['✓ 얼룩 처리', 'pri'] : sc === '겉면만' ? ['겉면만 닦음', 'gray'] : sc === '손상으로 부분 케어' ? ['부분 케어', 'mid'] : ['✓ ' + sc, 'pri'];
+  return `<div class="sr${sub ? ' sub' : ''}"><div class="srt"><span class="dot" style="background:${v == null ? '#CBD5E1' : COLOR[v]}">${i}</span><span class="srn"><b>${p.name} <small>${p.tech}</small></b><span class="${v === 2 ? 'bad' : ''}">${v == null ? '확인 안 함' : it.noCrit ? lvCust(p, v) : lvCust(p, v) + ' · ' + p.crit[v]}</span></span><span class="sch ${ch[1]}">${esc(ch[0])}</span></div>${(v === 2 || (Array.isArray(sc) && v > 0)) && !skipped(sc) ? `<p class="did"><b>오늘 한 일</b> · ${fixText(it, p, sc)}</p>` : ''}</div>`;
+}
+function scaleBox(list, cur) { return `<div class="scale">${list.map(([l, s]) => `<div class="${l === cur ? 'on' : ''}">${l}${l === cur ? ' · 이 집' : ''}<br>${s}</div>`).join('')}</div>`; }
+function report() {
+  const j = job(), k = j.item, it = IT[k], d = j.d, tb = it.tube ? tube(d) : null, g = grade(d, it), today = new Date(window.__VISIT || Date.now()), nx = nextCheck(k), adv = (function(a){ if (window.__TIPS) a.tips = window.__TIPS; return a; })(advice(k, d));
+  const ok = okLine(k, d.who || []);
+  const tabs = it.photos.map(([pk, l, , f, single]) => [pk, f === 'worst' ? (d.worst || l) : f === 'stainKind' ? stainName(d) : l, single]);
+  const ti = Math.min(U.tab, tabs.length - 1); const [pk, pl, single] = tabs[ti];
+  const pic = (id, i) => blob(id) ? `background-image:url(${blob(id)})` : it.ph[i];
+  const cap = pk === 'whole' ? `${it.noun} 전체예요.` : pk === 'worst' ? `가장 더러웠던 ${d.worst || '곳'}, 같은 자리예요.` : pk === 'close' ? '가까이서 찍었어요.' : pk === 'stainp' ? `${pl}이에요.${d.stainRes ? ` ${d.stainRes}.` : ''}` : pk === 'padp' ? '부위마다 닦아낸 흰 패드예요. 색이 진할수록 때가 많았어요.' : `${pl}, 씻기 전과 후예요.`;
+  const mi = idx(MITE, d.mite), mo = idx(MOLD, d.mold);
+  const w0 = num(d.w0), w1 = num(d.w1), ratio = w0 && w1 ? w1 / w0 : null;
+  const rows = [];
+  if (k === 'ac') {
+    if (mo >= 0) rows.push(['곰팡이 (송풍팬)', ['거의 없음', '조금 있음', '심함'][mo], TONE[mo]]);
+    if (d.lv.filter != null) rows.push(['먼지 거름망', it.parts[0].crit[d.lv.filter], TONE[d.lv.filter]]);
+    if (ratio != null) rows.push(['찬 바람 세기', ratio > 1.05 ? `세척 전보다 ${fmt(ratio)}배` : '세척 전과 비슷해요', ratio > 1.05 ? 'good' : 'gray']);
+  } else {
+    if (g != null) rows.push(['먼지·때', GW[g], TONE[g]]);
+    if (it.mite && mi >= 0) rows.push(['진드기 흔적', GW[mi], TONE[mi]]);
+    if (k === 'leather' && d.lv.surface != null) rows.push(['가죽 상태', lvCust(it.parts[3], d.lv.surface), TONE[d.lv.surface]]);
+    if (d.flagMold) rows.push(['곰팡이', '있었어요', 'warn']);
+    if (d.flagOdor) rows.push(['냄새', '나고 있었어요', 'mid']);
+    if (it.stainRes && (d.lv.stain ?? 0) > 0 && d.stainRes) rows.push([stainName(d), d.stainRes, { '다 빠졌어요': 'good', '옅게 남았어요': 'mid', '그대로예요': 'warn' }[d.stainRes]]);
+  }
+  const body = it.parts.filter((p) => p.key !== 'stain' && p.key !== 'surface');
+  const worst = body.reduce((a, p) => ((d.lv[p.key] ?? -1) > (d.lv[a.key] ?? -1) ? p : a));
+  const padList = PAD_ZONES.map(([z, l]) => [l, (d.pads || {})[z]]).filter((x) => x[1]);
+  const padTop = padList.reduce((a, x) => (!a || x[1] > a[1] ? x : a), null);
+  let summary;
+  if (k === 'ac') summary = (d.flagMold || d.flagOdor || mo > 0 ? '켤 때 나던 냄새는 송풍팬과 물받이에 붙은 곰팡이에서 나와요. 오늘 두 곳 모두 고압으로 씻어냈어요.' : '곰팡이는 적은 편이었어요.') + (ratio > 1.05 ? ' 막힌 핀이 뚫려 바람도 세졌어요.' : '');
+  else if (k === 'leather') summary = (padTop ? `패드가 가장 진하게 물든 곳은 ${padTop[0]}예요. ` : '') + ((d.lv.surface ?? 0) === 2 ? '코팅이 깨진 곳은 더 번지지 않게 보습까지 마쳤어요.' : (d.lv.surface ?? 0) === 1 ? '건조했던 가죽은 보습까지 마쳤어요.' : '세정 후 보습까지 마쳤어요.');
+  else summary = ((d.lv[worst.key] ?? 0) > 0 ? `${worst.name}에 때가 가장 많았어요. 쌓여 있던 만큼 오늘 빼냈어요.` : '전체적으로 깨끗한 편이었어요.') + (mi === 2 ? ' 진드기 흔적이 많았던 건 아래 관리법으로 줄일 수 있어요.' : '');
+  let more = window.__MEAS || '';
+  if (tb) more += `<div class="mb"><h3>세척한 물에서 가라앉은 때</h3><div class="r"><span>물 100mL 중 가라앉은 때 (${tb.min}분)</span><b>${fmt(tb.v)}mL</b></div>${tb.L ? `<div class="r"><span>오늘 나온 물 ${fmt(tb.L)}L 전체로 치면</span><b>약 ${tb.total}mL</b></div>` : ''}<small>${k === 'ac' ? '에어컨 물에는 검은 곰팡이와 먼지가 진하게 섞여 나와요.' : '가라앉은 양이라 물기도 조금 섞여 있어요.'}</small></div>`;
+  if (it.dust && num(d.dust)) more += `<div class="mb"><h3>빨아들인 먼지·각질</h3><div class="r"><span>먼지 통 무게</span><b>${fmt(num(d.dust))}g</b></div><small>A4 용지(약 5g) ${fmt(num(d.dust) / 5)}장쯤 되는 무게예요.</small></div>`;
+  if (k === 'ac') {
+    const o0 = num(d.out0), o1 = num(d.out1);
+    if (ratio) more += `<div class="mb"><h3>찬 바람 · 냉방 18℃, 바람 강으로 1분</h3><div class="r"><span>바람 세기 (전 → 후)</span><b>${fmt(w0)} → ${fmt(w1)}m/s</b></div>${o0 != null && o1 != null ? `<div class="r"><span>나오는 바람 온도 (전 → 후)</span><b>${fmt(o0)} → ${fmt(o1)}℃</b></div>` : ''}<small>${o0 != null && o1 != null && o1 < o0 ? '바람이 세지고 더 차가워져서 방이 더 빨리 시원해져요.' : '바람이 세지면 방이 더 빨리 시원해져요.'}</small></div>`;
+    if (mo >= 0) more += `<div class="mb"><h3>곰팡이 · 세척 전 송풍팬</h3>${scaleBox(MOLD, d.mold)}<small>${mo === 2 ? '켤 때마다 바람에 곰팡이가 섞여 나올 수 있던 상태예요. ' : ''}팬 날개 사이까지 고압으로 씻어냈어요.</small></div>`;
+  } else if (it.mite && mi >= 0) {
+    more += `<div class="mb"><h3>진드기 흔적 · 현미경 확인</h3><small>현미경 한 칸에서 검은 점이 ${['50개가 안 되게', '50~100개쯤', '100개 넘게'][mi]} 보였어요.</small>${scaleBox(MITE, d.mite)}<small>검은 점은 진드기 배설물로 보이는 흔적이에요. 흔적이 많으면 진드기도 많았을 가능성이 커요.</small></div>`;
+  }
+  let scope;
+  if (k === 'ac') {
+    const pp = Object.fromEntries(it.parts.map((p, i) => [p.key, [i + 1, p]]));
+    const arr = '<div class="arr">↓</div>';
+    scope = `<div class="flow">방 안 공기가 들어와서</div>${arr}${srow(...pp.filter, d)}${arr}${srow(...pp.fin, d)}${srow(...pp.drain, d, true)}${arr}${srow(...pp.fan, d)}${arr}${srow(...pp.outlet, d)}${arr}<div class="flow">우리 집 공기로 나가요</div><p style="font-size:14px">냄새는 주로 3번 물이 고이는 곳과 4번 바람 미는 팬에서 시작돼요.${!skipped(scopeOf(it, it.parts[2], d)) && !skipped(scopeOf(it, it.parts[3], d)) ? ' 오늘 두 곳 모두 씻어냈어요.' : ''}</p>`;
+  } else {
+    const dots = it.parts.map((p, i) => { const [x, y] = it.pos[p.key]; const v = d.lv[p.key]; return `<circle cx="${x}" cy="${y}" r="11" fill="${v == null ? '#CBD5E1' : COLOR[v]}" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y + 4}" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">${i + 1}</text>`; }).join('');
+    scope = `<svg viewBox="0 0 300 ${it.vb}" width="100%" role="img" aria-label="부위 그림. 번호 색이 세척 전 상태예요" style="display:block">${it.fig}${dots}</svg><div>${it.parts.map((p, i) => srow(i + 1, p, d)).join('')}</div>`;
+  }
+  const sig = blob('sig'); const sigOk = sig && String(sig).startsWith('data:image/');
+  const leftL = (d.left || []).filter((x) => x !== '없음' && it.left[x]);
+  const leftHtml = leftL.length ? leftL.map((x) => it.left[x]).join(' ') : (d.left || []).includes('없음') ? '모두 잘 빠졌어요.' : '';
+  const ready = readyText(d.ready);
+  return `<main>
+<p class="exnote">${window.__NOTE || ''}</p><div class="rh"><span class="brand">지클랩 안심 리포트</span><h2>${esc(d.name)}님,<br>${it.noun} 세척이 끝났어요</h2><span>${md(today)} · ${esc(d.tech)} 기사${k === 'chair' && num(d.chairs) ? ` · 의자 ${num(d.chairs)}개` : ''}</span></div>
+<section class="hero"><span class="q">${it.readyQ}</span><span class="a">${ready || '기사님이 알려 드려요'}</span>${ready ? `<p>${readySub(k, d.ready)}</p>` : ''}
+${ok ? `<div class="ok"><b>✓ ${ok}</b><span>${it.okSub}</span></div>` : ''}
+<div class="drysteps"><span>${it.dryT}</span>${it.dry.map((t, i) => `<div><i>${i + 1}</i>${t}</div>`).join('')}</div></section>
+<section class="rc"><h2>세척 전·후</h2><div class="tabs" role="group" aria-label="사진 고르기">${tabs.map(([, l], i) => `<button type="button" data-a="tab" data-v="${i}" aria-pressed="${i === ti}">${esc(l)}</button>`).join('')}</div>
+${single ? `<div class="pc one"><div role="img" aria-label="${esc(pl)}" style="${blob(pk + '_a') ? `background-image:url(${blob(pk + '_a')})` : 'background-color:#F4EFE6;background-image:radial-gradient(circle at 30% 50%,#A7845A 0 14%,transparent 24%),radial-gradient(circle at 70% 50%,#CBB08A 0 12%,transparent 22%)'}">${blob(pk + '_a') ? '' : '<i>예시 그림</i>'}</div></div>`
+    : `<div class="pc"><div role="img" aria-label="${esc(pl)} 세척 전" style="${pic(pk + '_b', 0)}"><em>전</em>${blob(pk + '_b') ? '' : '<i>예시 그림</i>'}</div><div role="img" aria-label="${esc(pl)} 세척 후" style="${pic(pk + '_a', 1)}"><em>후</em>${blob(pk + '_a') ? '' : '<i>예시 그림</i>'}</div></div>`}
+<p style="font-size:14px;color:var(--sub)">${esc(cap)}</p></section>
+<section class="rc"><h2>얼마나 더러웠나요?</h2>
+${tb ? `<div class="tb"><figure>${tubeSvg(tb.v)}<figcaption>침전관 100mL</figcaption></figure><div><p>세척한 물을 떠서 ${tb.min}분 두었더니, 바닥에 때가 이만큼 가라앉았어요.</p><span style="font-size:14px;color:var(--sub)">맑아 보이는 물에도 이만큼 섞여 나왔어요. 오늘 빼낸 물 전체에 이런 때가 섞여 있었어요.</span></div></div>` : ''}
+${it.pads && padList.length ? `<div class="pads">${padList.map(([l, n]) => `<div style="background:${PAD_COLOR[n - 1]};color:${n > 3 ? '#fff' : '#3b2a17'}"><b>${n}</b><span>${l}</span></div>`).join('')}</div><p style="font-size:14px;color:var(--sub)">부위마다 흰 패드 1장으로 닦았어요. 숫자가 클수록 패드가 진하게 물들었어요 (1 거의 깨끗 ~ 5 아주 진함).</p>` : ''}
+<div>${rows.map(([l, v, t]) => `<div class="kv"><span>${esc(l)}</span><span class="pill ${t}">${esc(v)}</span></div>`).join('')}</div>
+<p>${summary}</p>${more ? `<button type="button" class="more" data-a="more" aria-expanded="${U.more}">${U.more ? '접기' : '자세히 보기'}</button>${U.more ? more : ''}` : ''}</section>
+<section class="rc"><h2>어디를 어떻게 세척했나요</h2><span class="rsub">세척 전 상태는 기사님이 지클랩 기준으로 보고 골랐어요.</span>
+<div class="legend"><span>세척 전 상태</span>${[0, 1, 2].map((v) => `<span><i style="background:${COLOR[v]}"></i>${(it.legend || LVC)[v]}</span>`).join('')}</div>${scope}
+${sigOk ? `<div class="signed"><img src="${sig}" alt="고객 서명"><span>${esc(d.name)}님이 ${md(new Date(d.sigAt))} ${hm(new Date(d.sigAt))}에 이 내용을 기사님과 함께 확인하고 서명했어요.</span></div>` : ''}</section>
+${leftHtml || d.quote ? `<section class="rc"><h2>기사님이 본 것</h2>
+${leftHtml ? `<div class="grp"><span class="lab">${it.leftT}</span><p>${leftHtml}</p></div>` : ''}
+${d.quote ? `<div class="quote"><span class="av">${esc(String(d.tech || '기').slice(0, 1))}</span><div><p>“${esc(d.quote)}”</p><small>${esc(d.tech)} 기사</small></div></div>` : ''}</section>` : ''}
+<section class="rc"><span class="badge">답이 30집 모이면 켜져요</span><h2>깨끗했던 집은 이렇게 하고 있어요</h2><span class="rsub">${it.cleanT}</span>
+<div class="bars">${it.clean.map(([l, n]) => `<div><span class="n"><span>${l}</span><b>10집 중 ${n}집</b></span><span class="t"><i style="width:${n * 10}%"></i></span></div>`).join('')}</div>
+<small style="font-size:13px;color:var(--sub)">예시 숫자예요. 이렇게 하는 집이 많았다는 뜻이고, 이것만으로 깨끗해진다는 뜻은 아니에요.</small></section>
+<section class="rc"><h2>앞으로 이렇게 해 주세요</h2>${adv.told || d.extraOther ? `<p class="told">알려 주신 관리 · ${esc([adv.told, d.extraOther].filter(Boolean).join(' · '))}</p>` : ''}
+${adv.tips.map(([a, b], i) => `<div class="tip"><i>${i + 1}</i><div><b>${a}</b><span>${b}</span></div></div>`).join('')}
+${adv.good ? `<p class="goodl">${adv.good}</p>` : ''}
+<div class="nx"><div><span>다음 점검</span><b>${nx[0]}</b><span>${nx[1]}</span></div><button type="button" class="sw" data-a="alarm" aria-pressed="${U.alarm}"><i></i>그때 알려 주세요</button></div>
+<small style="font-size:13px;color:var(--sub)">알림톡이나 문자로 한 번만 보내요. 언제든 끌 수 있어요.</small></section>
+<section class="rc"><h2>문제가 생기면</h2><p>${it.problem}</p><div class="links"><a href="sms:16446191">사진 보내기</a><a href="tel:16446191">전화하기</a></div><small style="font-size:13px;color:var(--sub);text-align:center">지클랩 1644-6191</small></section>
+</main>${U.show ? `<div class="showbar"><span>기사님과 함께 보는 중이에요. 설명이 끝나면 서명을 받아요.</span><button type="button" data-a="tosign">서명 받으러 가기</button></div>` : ''}`;
+}
+function sheet() {
+  const d = D(); const body = U.body || smsText(); const sigAt = d.sigAt ? new Date(d.sigAt) : null;
+  return `<div class="sheet" data-a="bg"><div role="dialog" aria-modal="true" aria-labelledby="sht"><h2 id="sht">문자로 보내기</h2>
+<p class="hint" style="margin:0">${blob('sig') && sigAt ? `서명 받음 · ${md(sigAt)} ${hm(sigAt)}` : `서명 없이 보냄 · ${esc(d.nsr)}`}</p>
+<label class="f">받는 사람<input data-f="phone" type="tel" inputmode="tel" value="${esc(d.phone)}" placeholder="010-0000-0000" autocomplete="off"></label>
+<label class="f">문자 내용<textarea id="smsbody" rows="7">${esc(body)}</textarea></label>
+<div class="two"><a class="big" id="smsgo" href="${esc(smsHref(d.phone, body))}">문자 앱 열기</a><button type="button" class="ghost" data-a="copy">${U.copied ? '복사했어요' : '문구 복사'}</button></div>
+<p class="hint" style="margin:0">시험판이라 진짜 리포트 링크는 아직 없어요. 앱에 들어가면 '(리포트 링크)' 자리에 링크가 붙어요. 문자 앱이 열리지 않으면 문구를 복사해 붙여 넣어 주세요.</p>
+<button type="button" class="big" data-a="done">문자 보냈어요 · 완료로 표시</button>
+<button type="button" class="ghost" data-a="cust">고객이 받는 화면 보기</button><button type="button" class="txt" style="align-self:center" data-a="close">닫기</button></div></div>`;
+}
+
+function render() {
+  if (S.view !== 'list' && !job()) { S.view = 'list'; S.cur = null; }
+  let html;
+  if (S.view === 'list') {
+    html = `<header><div class="tt"><div><h1>안심 리포트 시험판</h1><p class="note">지클랩 · 앱과 연결되지 않은 연습용이에요. 쓴 내용과 사진·서명은 이 휴대폰 브라우저에만 저장돼요.</p></div></div></header>${listView()}${U.detail ? detailSheet() : ''}`;
+    document.title = '안심 리포트 시험판';
+  } else {
+    const j = job(), it = IT[j.item];
+    html = `<div class="views"><div class="jh"><button type="button" class="txt" data-a="home" aria-label="스케줄 상세로">← 스케줄</button><span class="jhn"><b>${esc(j.d.name)}님 · ${esc(it.label)}</b><small id="saved">${savedText(j)}</small></span></div>
+<div class="seg" role="group" aria-label="화면">${[['tech', '기사 화면'], ['cust', '고객 화면']].map(([v, l]) => `<button type="button" data-a="view" data-v="${v}" aria-pressed="${S.view === v}">${l}</button>`).join('')}</div></div>
+${S.view === 'tech' ? tech() : report()}${U.sheet ? sheet() : ''}`;
+    document.title = `지클랩 안심 리포트 · ${j.d.name} ${it.label}`;
+  }
+  $('#app').innerHTML = html;
+  if (S.view === 'tech') initSig();
+}
+function rerender() { const y = window.scrollY; render(); window.scrollTo(0, y); }
+
+function initSig() {
+  const c = $('#sigc'); if (!c) return;
+  const d = D(); const r = c.getBoundingClientRect(); const dpr = window.devicePixelRatio || 1;
+  c.width = Math.round(r.width * dpr); c.height = Math.round(r.height * dpr);
+  const g = c.getContext('2d'); g.scale(dpr, dpr); g.lineWidth = 2.8; g.lineCap = 'round'; g.lineJoin = 'round'; g.strokeStyle = '#191F28'; g.fillStyle = '#191F28';
+  const old = blob('sig');
+  if (old) { const im = new Image(); im.onload = () => g.drawImage(im, 0, 0, r.width, r.height); im.src = old; }
+  let down = false, last = null;
+  const pt = (e) => { const b = c.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+  c.addEventListener('pointerdown', (e) => { e.preventDefault(); down = true; try { c.setPointerCapture(e.pointerId); } catch (x) { /* 무시 */ } last = pt(e); g.beginPath(); g.arc(last[0], last[1], 1.4, 0, Math.PI * 2); g.fill(); const p = $('#sigph'); if (p) p.remove(); });
+  c.addEventListener('pointermove', (e) => { if (!down) return; const p = pt(e); g.beginPath(); g.moveTo(last[0], last[1]); g.lineTo(p[0], p[1]); g.stroke(); last = p; });
+  const up = () => {
+    if (!down) return; down = false;
+    const first = !blob('sig');
+    d.sigAt = Date.now(); d.noSign = false; d.nsr = '';
+    setBlob('sig', c.toDataURL('image/png'));
+    if (first) rerender();
+  };
+  c.addEventListener('pointerup', up); c.addEventListener('pointercancel', up);
+}
+
+async function loadPhoto(file) {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = new Image(); img.src = url; await img.decode();
+    const s = Math.min(1, 1000 / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', 0.8);
+  } finally { URL.revokeObjectURL(url); }
+}
+function upSms() { const a = $('#smsgo'), b = $('#smsbody'); if (a && b) a.href = smsHref(D().phone, b.value); }
+
+const EDITS = ['one', 'many', 'lv', 'sc', 'rs', 'flag', 'dil', 'pad', 'clr', 'nosign', 'fill'];
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
+  const a = b.dataset.a, k = b.dataset.k, v = b.dataset.v;
+  const armed = U.arm; if (a !== 'wipe' && a !== 'resetall' && a !== 'fresh') U.arm = '';
+  const d = job() ? D() : null;
+  switch (a) {
+    case 'open': S.cur = v; U.detail = null; U.ask = false; S.view = job().status === 'done' ? 'cust' : 'tech'; U.tab = 0; U.more = false; U.show = false; save(); render(); window.scrollTo(0, 0); return;
+    case 'home': U.detail = S.cur; U.ask = false; S.view = 'list'; S.cur = null; U.sheet = false; save(); render(); return;
+    case 'detail': U.detail = v; U.ask = false; render(); return;
+    case 'closedetail': U.detail = null; U.ask = false; render(); return;
+    case 'bgd': if (e.target !== b) return; U.detail = null; U.ask = false; render(); return;
+    case 'write': {
+      const j = S.jobs.find((x) => x.id === v);
+      if (j.status === 'draft') { U.ask = true; render(); return; }
+      S.cur = v; S.view = 'tech'; U.detail = null; U.tab = 0; U.more = false; U.show = false; save(); render(); window.scrollTo(0, 0); return;
+    }
+    case 'fresh': {
+      if (armed !== 'fresh') { U.arm = 'fresh'; render(); return; }
+      const j = S.jobs.find((x) => x.id === U.detail);
+      Object.keys(BL).filter((x) => x.startsWith(j.id + '/')).forEach((x) => { delete BL[x]; DB.put(x, null); });
+      j.d = empty(j.item, j.d.name); j.status = 'new'; j.savedAt = 0;
+      S.cur = j.id; S.view = 'tech'; U.detail = null; U.ask = false; save(); render(); window.scrollTo(0, 0); return;
+    }
+    case 'add': {
+      const id = 'j' + (S.seq++); const t = new Date(Date.now() + 60 * 60000);
+      S.jobs.push({ id, time: `${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')}`, item: v, status: 'new', savedAt: 0, doneAt: 0, d: empty(v, '새 고객') });
+      S.cur = id; S.view = 'tech'; save(); render(); window.scrollTo(0, 0); return;
+    }
+    case 'resetall':
+      if (armed !== 'all') { U.arm = 'all'; rerender(); return; }
+      U.arm = ''; Object.keys(BL).forEach((x) => { delete BL[x]; DB.put(x, null); }); S = seed(); save(); render(); window.scrollTo(0, 0); return;
+    case 'wipe':
+      if (armed !== 'wipe') { U.arm = 'wipe'; rerender(); return; }
+      U.arm = ''; Object.keys(BL).filter((x) => x.startsWith(S.cur + '/')).forEach((x) => { delete BL[x]; DB.put(x, null); });
+      { const j = job(); j.d = empty(j.item, j.d.name); j.status = 'new'; j.savedAt = 0; }
+      save(); render(); window.scrollTo(0, 0); return;
+    case 'fill': withExample(job().item, d); break;
+    case 'view': S.view = v; U.show = false; save(); render(); window.scrollTo(0, 0); return;
+    case 'one': d[k] = d[k] === v ? '' : v; break;
+    case 'many': {
+      let arr = d[k] || [];
+      const solo = v === '없음' || v === '어른만';
+      arr = arr.includes(v) ? arr.filter((x) => x !== v) : solo ? [v] : [...arr.filter((x) => x !== '없음' && x !== '어른만'), v];
+      d[k] = arr; break;
+    }
+    case 'lv': if (d.lv[k] === +v) delete d.lv[k]; else d.lv[k] = +v; break;
+    case 'sc': {
+      const it = IT[job().item], p = it.parts.find((x) => x.key === k);
+      if (isMulti(it, p)) {
+        let arr = scopeOf(it, p, d).slice();
+        arr = arr.includes(v) ? arr.filter((x) => x !== v) : v === '손대지 않음' ? [v] : [...arr.filter((x) => x !== '손대지 않음'), v];
+        d.scope[k] = arr.length ? arr : [p.deep];
+      } else d.scope[k] = v;
+      if (!skipped(scopeOf(it, p, d))) delete d.reason[k];
+      break;
+    }
+    case 'rs': d.reason[k] = v; break;
+    case 'flag': d[k] = !d[k]; break;
+    case 'dil': d.dil = !d.dil; break;
+    case 'pad': d.pads = Object.assign({}, d.pads); if (d.pads[k] === +v) delete d.pads[k]; else d.pads[k] = +v; break;
+    case 'tab': U.tab = +v; break;
+    case 'more': U.more = !U.more; break;
+    case 'alarm': U.alarm = !U.alarm; break;
+    case 'show': S.view = 'cust'; U.show = true; save(); render(); window.scrollTo(0, 0); return;
+    case 'tosign': S.view = 'tech'; U.show = false; save(); render(); { const s = $('#sign'); if (s) s.scrollIntoView({ block: 'start' }); } return;
+    case 'clr': d.sigAt = 0; setBlob('sig', null); break;
+    case 'nosign': d.noSign = !d.noSign; d.nsr = ''; break;
+    case 'send': if (!canSend(d)) return; U.sheet = true; U.body = smsText(); U.copied = false; break;
+    case 'close': U.sheet = false; break;
+    case 'bg': if (e.target !== b) return; U.sheet = false; break;
+    case 'copy': {
+      const t = $('#smsbody');
+      try { navigator.clipboard.writeText(t.value).then(() => { U.copied = true; U.body = t.value; rerender(); }, () => { t.select(); }); } catch (x) { t.select(); }
+      return;
+    }
+    case 'done': { const j = job(); j.status = 'done'; j.doneAt = Date.now(); U.sheet = false; U.detail = j.id; S.view = 'list'; S.cur = null; save(); render(); window.scrollTo(0, 0); return; }
+    case 'cust': U.sheet = false; S.view = 'cust'; U.show = false; save(); render(); window.scrollTo(0, 0); return;
+    default: return;
+  }
+  if (EDITS.includes(a) || a === 'nsr') touch(); else save();
+  rerender();
+});
+document.addEventListener('input', (e) => {
+  const t = e.target;
+  if (t.id === 'smsbody') { U.body = t.value; upSms(); return; }
+  const f = t.dataset && t.dataset.f; if (!f || !job()) return;
+  D()[f] = t.value; touch();
+  if (['t10', 't30', 'water'].includes(f)) { const el = $('#calc'); if (el) el.textContent = tubeLine(D()); }
+  if (f === 'phone') upSms();
+});
+document.addEventListener('change', (e) => {
+  const t = e.target; if (!job()) return;
+  if (t.tagName === 'SELECT' && t.dataset.f) { D()[t.dataset.f] = t.value; touch(); rerender(); }
+  if (t.tagName === 'INPUT' && t.dataset.f && ['t10', 't30', 'chairs'].includes(t.dataset.f)) rerender();
+  if (t.dataset && t.dataset.ph && t.files && t.files[0]) {
+    const id = t.dataset.ph, cur = S.cur;
+    loadPhoto(t.files[0]).then((u) => { if (S.cur !== cur) return; setBlob(id, u); rerender(); }).catch(() => { /* 읽을 수 없는 사진은 건너뛰어요 */ });
+  }
+});
+document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (U.sheet) { U.sheet = false; rerender(); } else if (U.detail) { U.detail = null; U.ask = false; render(); } });
+/* 앱을 나가거나 화면이 꺼질 때도 한 번 더 저장해요 */
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') save(); });
+window.addEventListener('pagehide', save);
+
+function start(data) {
+  if (data && data.v === 2 && Array.isArray(data.jobs)) S = data;
+  render();
+  Promise.resolve().then(() => ({})).then((all) => {
+    Object.keys(BL).forEach((k) => { if (!(k in all)) DB.put(k, BL[k]); });
+    Object.assign(BL, all);
+    rerender();
+  });
+}
+if (window.claude && window.claude.hot) window.claude.hot.snapshot(() => S);
+if (window.claude && window.claude.hot && window.claude.hot.ready) window.claude.hot.ready(start); else start((window.claude && window.claude.hot && window.claude.hot.data) || {});
+}
+</script>
+</body>
+</html>
